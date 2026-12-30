@@ -1,0 +1,28 @@
+﻿问题编号,问题类型,英文问题,忠实度,上下文相关性,回答相关性,评价耗时（秒）,是否全部完成
+Q001,基本概念,What is retrieval-augmented generation?,1.0,1.0,0.8953953955427556,25.447,True
+Q002,基本概念,What is dense passage retrieval?,1.0,1.0,0.884121406459354,19.46,True
+Q003,基本概念,What is Fusion-in-Decoder?,1.0,1.0,0.8619868168122027,24.283,True
+Q004,基本概念,What is the main purpose of RAGAS?,1.0,1.0,0.9999999999999579,15.423,True
+Q005,基本概念,What is Self-RAG?,1.0,1.0,0.7793869435323627,20.977,True
+Q006,基本概念,What are parametric and non-parametric memory in RAG?,1.0,1.0,0.9748666733266744,17.898,True
+Q007,方法原理,How does DPR encode questions and passages?,0.8333333333333334,1.0,0.9171467266666719,73.744,True
+Q008,方法原理,How does RAG combine retrieval and generation?,1.0,1.0,0.9639991127710393,29.381,True
+Q009,方法原理,How does Fusion-in-Decoder process multiple passages?,1.0,1.0,0.9490101008212325,23.924,True
+Q010,方法原理,How does RAGAS evaluate answer faithfulness?,0.4444444444444444,1.0,0.8484233559149706,30.968,True
+Q011,方法原理,How does Self-RAG decide when to retrieve evidence?,1.0,1.0,0.9123453006208143,24.131,True
+Q012,方法原理,How does Self-RAG use reflection tokens?,0.9411764705882353,1.0,0.9634942919777153,25.652,True
+Q013,实验结果,How does DPR perform compared with BM25 on open-domain QA?,1.0,1.0,0.8935044761389609,27.135,True
+Q014,实验结果,What experimental improvements does RAG achieve on knowledge-intensive tasks?,1.0,1.0,0.8620852800030322,33.323,True
+Q015,实验结果,How does the number of retrieved passages affect Fusion-in-Decoder performance?,1.0,1.0,0.9790060093881356,22.829,True
+Q016,实验结果,How well do RAGAS metrics agree with human judgments?,1.0,1.0,0.8566073550528658,24.785,True
+Q017,实验结果,How does Self-RAG perform on long-form generation tasks?,0.8888888888888888,1.0,0.9129525631949384,31.732,True
+Q018,实验结果,What improvements does Self-RAG achieve in citation precision?,1.0,1.0,0.9953732423912561,39.079,True
+Q019,跨论文对比,How do DPR and RAG differ in their main objectives?,1.0,1.0,0.9759990878468866,25.934,True
+Q020,跨论文对比,How does Self-RAG differ from conventional RAG?,1.0,1.0,0.9717722294191059,32.562,True
+Q021,跨论文对比,How do RAG and Fusion-in-Decoder integrate retrieved passages differently?,0.75,0.5,0.0,25.393,True
+Q022,跨论文对比,How do RAGAS and Self-RAG address factual accuracy differently?,0.875,0.5,0.0,28.574,True
+Q023,跨论文对比,What roles do dense retrieval and generative readers play in open-domain QA?,0.8181818181818182,0.5,0.8672701155157085,34.183,True
+Q024,专业细节,What is the difference between RAG-Sequence and RAG-Token?,0.8,1.0,0.9999999999999328,28.864,True
+Q025,专业细节,How are in-batch negatives used in DPR training?,1.0,1.0,0.9498855267941164,22.935,True
+Q026,专业细节,What are the main evaluation dimensions proposed by RAGAS?,1.0,1.0,0.9884017200965527,17.038,True
+Q027,专业细节,What are the different types of reflection tokens in Self-RAG?,1.0,1.0,0.9767323674033114,21.717,True

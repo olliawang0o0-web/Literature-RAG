@@ -1,0 +1,683 @@
+[
+  {
+    "question_id": "Q001",
+    "question": "What is retrieval-augmented generation?",
+    "category": "基本概念",
+    "answerable": true,
+    "relevant_docs": [
+      "2005.11401"
+    ],
+    "evidence": [
+      {
+        "chunk_id": "2005.11401_1_0",
+        "doc_id": "2005.11401",
+        "page": 1,
+        "token_count": 386
+      },
+      {
+        "chunk_id": "2005.11401_2_1",
+        "doc_id": "2005.11401",
+        "page": 2,
+        "token_count": 386
+      }
+    ],
+    "reference_answer": "RAG将预训练模型的参数记忆与从外部索引检索到的非参数记忆结合，用于生成回答。",
+    "verified": false,
+    "ai_review_note": "第2页也解释了参数记忆与外部索引如何结合。"
+  },
+  {
+    "question_id": "Q002",
+    "question": "What is dense passage retrieval?",
+    "category": "基本概念",
+    "answerable": true,
+    "relevant_docs": [
+      "2004.04906",
+      "2007.01282"
+    ],
+    "evidence": [
+      {
+        "chunk_id": "2004.04906_3_0",
+        "doc_id": "2004.04906",
+        "page": 3,
+        "token_count": 386
+      },
+      {
+        "chunk_id": "2007.01282_3_1",
+        "doc_id": "2007.01282",
+        "page": 3,
+        "token_count": 386
+      }
+    ],
+    "reference_answer": "DPR将问题和段落编码为稠密向量，按向量点积对段落排序。",
+    "verified": false,
+    "ai_review_note": "FiD论文第3页也明确写出双编码与点积。DPR第2页末只解释了段落编码，未计为完整证据。"
+  },
+  {
+    "question_id": "Q003",
+    "question": "What is Fusion-in-Decoder?",
+    "category": "基本概念",
+    "answerable": true,
+    "relevant_docs": [
+      "2007.01282"
+    ],
+    "evidence": [
+      {
+        "chunk_id": "2007.01282_3_2",
+        "doc_id": "2007.01282",
+        "page": 3,
+        "token_count": 327
+      },
+      {
+        "chunk_id": "2007.01282_3_1",
+        "doc_id": "2007.01282",
+        "page": 3,
+        "token_count": 386
+      }
+    ],
+    "reference_answer": "Fusion-in-Decoder分别编码各个问题与段落的组合，由解码器联合利用多个段落的信息生成答案。",
+    "verified": false,
+    "ai_review_note": "第3页相邻两块均说明独立编码和联合解码。"
+  },
+  {
+    "question_id": "Q004",
+    "question": "What is the main purpose of RAGAS?",
+    "category": "基本概念",
+    "answerable": true,
+    "relevant_docs": [
+      "2309.15217"
+    ],
+    "evidence": [
+      {
+        "chunk_id": "2309.15217_1_0",
+        "doc_id": "2309.15217",
+        "page": 1,
+        "token_count": 386
+      }
+    ],
+    "reference_answer": "RAGAS旨在无需人工编写参考答案的情况下评估检索增强生成系统。",
+    "verified": false,
+    "ai_review_note": "原文支持无需人工参考答案，不能推断完全无需人工检查。"
+  },
+  {
+    "question_id": "Q005",
+    "question": "What is Self-RAG?",
+    "category": "基本概念",
+    "answerable": true,
+    "relevant_docs": [
+      "2310.11511"
+    ],
+    "evidence": [
+      {
+        "chunk_id": "2310.11511_1_2",
+        "doc_id": "2310.11511",
+        "page": 1,
+        "token_count": 281
+      }
+    ],
+    "reference_answer": "Self-RAG让模型按需检索并反思生成内容，以提高事实准确性和生成质量。",
+    "verified": false,
+    "ai_review_note": "摘要明确说明按需检索和自我反思。"
+  },
+  {
+    "question_id": "Q006",
+    "question": "What are parametric and non-parametric memory in RAG?",
+    "category": "基本概念",
+    "answerable": true,
+    "relevant_docs": [
+      "2005.11401"
+    ],
+    "evidence": [
+      {
+        "chunk_id": "2005.11401_1_0",
+        "doc_id": "2005.11401",
+        "page": 1,
+        "token_count": 386
+      },
+      {
+        "chunk_id": "2005.11401_2_1",
+        "doc_id": "2005.11401",
+        "page": 2,
+        "token_count": 386
+      }
+    ],
+    "reference_answer": "参数记忆存储在预训练序列到序列模型的权重中，非参数记忆是由神经检索器访问的维基百科稠密向量索引。",
+    "verified": false,
+    "ai_review_note": "第2页同时给出两种记忆的具体实现。"
+  },
+  {
+    "question_id": "Q007",
+    "question": "How does DPR encode questions and passages?",
+    "category": "方法原理",
+    "answerable": true,
+    "relevant_docs": [
+      "2004.04906"
+    ],
+    "evidence": [
+      {
+        "chunk_id": "2004.04906_3_0",
+        "doc_id": "2004.04906",
+        "page": 3,
+        "token_count": 386
+      }
+    ],
+    "reference_answer": "DPR用两个独立的无大小写区分的BERT-base编码器分别处理问题和段落，取各自的CLS位置表示形成768维向量，以点积计算相关性。",
+    "verified": false,
+    "ai_review_note": "已核对两套独立BERT、CLS和768维。"
+  },
+  {
+    "question_id": "Q008",
+    "question": "How does RAG combine retrieval and generation?",
+    "category": "方法原理",
+    "answerable": true,
+    "relevant_docs": [
+      "2005.11401"
+    ],
+    "evidence": [
+      {
+        "chunk_id": "2005.11401_1_0",
+        "doc_id": "2005.11401",
+        "page": 1,
+        "token_count": 386
+      },
+      {
+        "chunk_id": "2005.11401_2_2",
+        "doc_id": "2005.11401",
+        "page": 2,
+        "token_count": 386
+      }
+    ],
+    "reference_answer": "检索器从维基百科索引中找出相关段落，序列到序列模型结合输入和检索段落生成答案。",
+    "verified": false,
+    "ai_review_note": "第2页方法部分也说明检索文本用作生成上下文。"
+  },
+  {
+    "question_id": "Q009",
+    "question": "How does Fusion-in-Decoder process multiple passages?",
+    "category": "方法原理",
+    "answerable": true,
+    "relevant_docs": [
+      "2007.01282"
+    ],
+    "evidence": [
+      {
+        "chunk_id": "2007.01282_3_2",
+        "doc_id": "2007.01282",
+        "page": 3,
+        "token_count": 327
+      },
+      {
+        "chunk_id": "2007.01282_3_1",
+        "doc_id": "2007.01282",
+        "page": 3,
+        "token_count": 386
+      }
+    ],
+    "reference_answer": "每个段落和问题一起单独编码，解码器对所有编码结果进行联合注意力计算并生成答案。",
+    "verified": false,
+    "ai_review_note": "相邻段落说明问题与各段落拼接和解码器注意力。"
+  },
+  {
+    "question_id": "Q010",
+    "question": "How does RAGAS evaluate answer faithfulness?",
+    "category": "方法原理",
+    "answerable": true,
+    "relevant_docs": [
+      "2309.15217"
+    ],
+    "evidence": [
+      {
+        "chunk_id": "2309.15217_3_1",
+        "doc_id": "2309.15217",
+        "page": 3,
+        "token_count": 386
+      }
+    ],
+    "reference_answer": "将答案拆成可核查的陈述，逐条判断检索上下文是否支持，支持的陈述数除以陈述总数即忠实度。",
+    "verified": false,
+    "ai_review_note": "原文给出受支持陈述数除以全部陈述数。"
+  },
+  {
+    "question_id": "Q011",
+    "question": "How does Self-RAG decide when to retrieve evidence?",
+    "category": "方法原理",
+    "answerable": true,
+    "relevant_docs": [
+      "2310.11511"
+    ],
+    "evidence": [
+      {
+        "chunk_id": "2310.11511_6_0",
+        "doc_id": "2310.11511",
+        "page": 6,
+        "token_count": 386
+      }
+    ],
+    "reference_answer": "Self-RAG可直接预测Retrieve标记，也可在Retrieve各选项中，按Yes的归一化概率是否超过设定阈值决定是否检索。",
+    "verified": false,
+    "ai_review_note": "阈值是可选策略，补充直接预测与归一化概率的区别。"
+  },
+  {
+    "question_id": "Q012",
+    "question": "How does Self-RAG use reflection tokens?",
+    "category": "方法原理",
+    "answerable": true,
+    "relevant_docs": [
+      "2310.11511"
+    ],
+    "evidence": [
+      {
+        "chunk_id": "2310.11511_1_2",
+        "doc_id": "2310.11511",
+        "page": 1,
+        "token_count": 281
+      },
+      {
+        "chunk_id": "2310.11511_17_0",
+        "doc_id": "2310.11511",
+        "page": 17,
+        "token_count": 386
+      }
+    ],
+    "reference_answer": "模型在生成过程中穿插反思标记，决定是否检索，并评价段落相关性、证据支持程度和回答效用。",
+    "verified": false,
+    "ai_review_note": "第1页说明生成机制，第17页给出标记含义，需组合核验。"
+  },
+  {
+    "question_id": "Q013",
+    "question": "How does DPR perform compared with BM25 on open-domain QA?",
+    "category": "实验结果",
+    "answerable": true,
+    "relevant_docs": [
+      "2004.04906"
+    ],
+    "evidence": [
+      {
+        "chunk_id": "2004.04906_1_0",
+        "doc_id": "2004.04906",
+        "page": 1,
+        "token_count": 386
+      }
+    ],
+    "reference_answer": "在论文的开放域问答实验中，DPR的前20个段落检索准确率比Lucene BM25高9至19个百分点。该数值衡量检索表现，不能直接当作最终问答准确率的提升。",
+    "verified": false,
+    "ai_review_note": "9至19个百分点指Top-20检索准确率。第7页定性比较不能证明具体数值。"
+  },
+  {
+    "question_id": "Q014",
+    "question": "What experimental improvements does RAG achieve on knowledge-intensive tasks?",
+    "category": "实验结果",
+    "answerable": true,
+    "relevant_docs": [
+      "2005.11401"
+    ],
+    "evidence": [
+      {
+        "chunk_id": "2005.11401_1_1",
+        "doc_id": "2005.11401",
+        "page": 1,
+        "token_count": 348
+      },
+      {
+        "chunk_id": "2005.11401_2_2",
+        "doc_id": "2005.11401",
+        "page": 2,
+        "token_count": 386
+      }
+    ],
+    "reference_answer": "论文报告RAG在三个开放域问答任务上达到当时的最佳水平，在生成任务上比仅用参数记忆的基线生成了更具体、更多样且更符合事实的文本。",
+    "verified": false,
+    "ai_review_note": "第2页同时报告三个问答任务与生成质量提升。"
+  },
+  {
+    "question_id": "Q015",
+    "question": "How does the number of retrieved passages affect Fusion-in-Decoder performance?",
+    "category": "实验结果",
+    "answerable": true,
+    "relevant_docs": [
+      "2007.01282"
+    ],
+    "evidence": [
+      {
+        "chunk_id": "2007.01282_4_2",
+        "doc_id": "2007.01282",
+        "page": 4,
+        "token_count": 248
+      }
+    ],
+    "reference_answer": "在论文测试的范围内，增加联合处理的检索段落数量提高了问答准确率。",
+    "verified": false,
+    "ai_review_note": "结论限定于论文实验范围，不外推为段落越多越好。"
+  },
+  {
+    "question_id": "Q016",
+    "question": "How well do RAGAS metrics agree with human judgments?",
+    "category": "实验结果",
+    "answerable": true,
+    "relevant_docs": [
+      "2309.15217"
+    ],
+    "evidence": [
+      {
+        "chunk_id": "2309.15217_5_0",
+        "doc_id": "2309.15217",
+        "page": 5,
+        "token_count": 386
+      }
+    ],
+    "reference_answer": "在WikiEval的成对比较中，忠实度、答案相关性和上下文相关性与人工判断的一致率分别为95%、78%和70%。",
+    "verified": false,
+    "ai_review_note": "表1核对三项一致率，指标是成对判断的一致性。"
+  },
+  {
+    "question_id": "Q017",
+    "question": "How does Self-RAG perform on long-form generation tasks?",
+    "category": "实验结果",
+    "answerable": true,
+    "relevant_docs": [
+      "2310.11511"
+    ],
+    "evidence": [
+      {
+        "chunk_id": "2310.11511_1_1",
+        "doc_id": "2310.11511",
+        "page": 1,
+        "token_count": 386
+      }
+    ],
+    "reference_answer": "论文报告Self-RAG在长文本生成任务中提高了事实准确性和引用准确性。",
+    "verified": false,
+    "ai_review_note": "摘要支持长文本事实性与引用准确性改善。"
+  },
+  {
+    "question_id": "Q018",
+    "question": "What improvements does Self-RAG achieve in citation precision?",
+    "category": "实验结果",
+    "answerable": true,
+    "relevant_docs": [
+      "2310.11511"
+    ],
+    "evidence": [
+      {
+        "chunk_id": "2310.11511_8_3",
+        "doc_id": "2310.11511",
+        "page": 8,
+        "token_count": 253
+      }
+    ],
+    "reference_answer": "在ASQA上，Self-RAG的引用精确率和召回率超过多数基线，其中引用精确率超过ChatGPT。",
+    "verified": false,
+    "ai_review_note": "限定ASQA，超过ChatGPT的结论只用于引用精确率。"
+  },
+  {
+    "question_id": "Q019",
+    "question": "How do DPR and RAG differ in their main objectives?",
+    "category": "跨论文对比",
+    "answerable": true,
+    "relevant_docs": [
+      "2004.04906",
+      "2005.11401"
+    ],
+    "evidence": [
+      {
+        "chunk_id": "2004.04906_1_0",
+        "doc_id": "2004.04906",
+        "page": 1,
+        "token_count": 386
+      },
+      {
+        "chunk_id": "2005.11401_1_0",
+        "doc_id": "2005.11401",
+        "page": 1,
+        "token_count": 386
+      }
+    ],
+    "reference_answer": "DPR主要解决如何找到包含答案的段落，RAG进一步利用检索结果生成回答。",
+    "verified": false,
+    "ai_review_note": "两篇摘要分别解释检索与生成目标，单篇命中不能证明完整比较。"
+  },
+  {
+    "question_id": "Q020",
+    "question": "How does Self-RAG differ from conventional RAG?",
+    "category": "跨论文对比",
+    "answerable": true,
+    "relevant_docs": [
+      "2005.11401",
+      "2310.11511"
+    ],
+    "evidence": [
+      {
+        "chunk_id": "2005.11401_1_0",
+        "doc_id": "2005.11401",
+        "page": 1,
+        "token_count": 386
+      },
+      {
+        "chunk_id": "2310.11511_2_1",
+        "doc_id": "2310.11511",
+        "page": 2,
+        "token_count": 386
+      }
+    ],
+    "reference_answer": "常规RAG通常固定检索若干段落。Self-RAG按需检索，并在生成中评价证据与输出。",
+    "verified": false,
+    "ai_review_note": "常规固定检索与按需检索的对比直接见Self-RAG第2页。"
+  },
+  {
+    "question_id": "Q021",
+    "question": "How do RAG and Fusion-in-Decoder integrate retrieved passages differently?",
+    "category": "跨论文对比",
+    "answerable": true,
+    "relevant_docs": [
+      "2005.11401",
+      "2007.01282"
+    ],
+    "evidence": [
+      {
+        "chunk_id": "2005.11401_1_0",
+        "doc_id": "2005.11401",
+        "page": 1,
+        "token_count": 386
+      },
+      {
+        "chunk_id": "2007.01282_3_2",
+        "doc_id": "2007.01282",
+        "page": 3,
+        "token_count": 327
+      },
+      {
+        "chunk_id": "2005.11401_3_0",
+        "doc_id": "2005.11401",
+        "page": 3,
+        "token_count": 386
+      }
+    ],
+    "reference_answer": "RAG按序列或词元对不同检索段落条件下的生成概率进行边缘化，FiD独立编码各段落后在解码器中融合信息。",
+    "verified": false,
+    "ai_review_note": "补充RAG第3页的边缘化公式，需结合FiD的解码机制。"
+  },
+  {
+    "question_id": "Q022",
+    "question": "How do RAGAS and Self-RAG address factual accuracy differently?",
+    "category": "跨论文对比",
+    "answerable": true,
+    "relevant_docs": [
+      "2309.15217",
+      "2310.11511"
+    ],
+    "evidence": [
+      {
+        "chunk_id": "2309.15217_3_1",
+        "doc_id": "2309.15217",
+        "page": 3,
+        "token_count": 386
+      },
+      {
+        "chunk_id": "2310.11511_2_1",
+        "doc_id": "2310.11511",
+        "page": 2,
+        "token_count": 386
+      }
+    ],
+    "reference_answer": "RAGAS评估已有答案中的陈述是否得到上下文支持，Self-RAG在生成过程中检索和自评以改善事实准确性。",
+    "verified": false,
+    "ai_review_note": "忠实度评分与生成时自评是不同环节，需两篇材料。"
+  },
+  {
+    "question_id": "Q023",
+    "question": "What roles do dense retrieval and generative readers play in open-domain QA?",
+    "category": "跨论文对比",
+    "answerable": true,
+    "relevant_docs": [
+      "2004.04906",
+      "2007.01282"
+    ],
+    "evidence": [
+      {
+        "chunk_id": "2004.04906_3_0",
+        "doc_id": "2004.04906",
+        "page": 3,
+        "token_count": 386
+      },
+      {
+        "chunk_id": "2007.01282_3_2",
+        "doc_id": "2007.01282",
+        "page": 3,
+        "token_count": 327
+      },
+      {
+        "chunk_id": "2007.01282_3_1",
+        "doc_id": "2007.01282",
+        "page": 3,
+        "token_count": 386
+      }
+    ],
+    "reference_answer": "稠密检索器用向量相似度筛选候选段落，生成式阅读器综合这些段落生成答案。",
+    "verified": false,
+    "ai_review_note": "FiD第3页同一块完整解释检索和阅读两个角色，可独立支持答案。"
+  },
+  {
+    "question_id": "Q024",
+    "question": "What is the difference between RAG-Sequence and RAG-Token?",
+    "category": "专业细节",
+    "answerable": true,
+    "relevant_docs": [
+      "2005.11401"
+    ],
+    "evidence": [
+      {
+        "chunk_id": "2005.11401_3_0",
+        "doc_id": "2005.11401",
+        "page": 3,
+        "token_count": 386
+      },
+      {
+        "chunk_id": "2005.11401_1_0",
+        "doc_id": "2005.11401",
+        "page": 1,
+        "token_count": 386
+      }
+    ],
+    "reference_answer": "RAG-Sequence假定整条输出序列依赖同一潜在段落，RAG-Token允许不同输出词元依赖不同段落。",
+    "verified": false,
+    "ai_review_note": "第3页给出概率模型，第1页给出直观解释。"
+  },
+  {
+    "question_id": "Q025",
+    "question": "How are in-batch negatives used in DPR training?",
+    "category": "专业细节",
+    "answerable": true,
+    "relevant_docs": [
+      "2004.04906"
+    ],
+    "evidence": [
+      {
+        "chunk_id": "2004.04906_3_3",
+        "doc_id": "2004.04906",
+        "page": 3,
+        "token_count": 190
+      }
+    ],
+    "reference_answer": "对B对问题和正例段落计算B×B相似度矩阵。每个问题以对应段落为正例，批内其他B−1个段落为负例。",
+    "verified": false,
+    "ai_review_note": "核对批内矩阵和每题负例数量。"
+  },
+  {
+    "question_id": "Q026",
+    "question": "What are the main evaluation dimensions proposed by RAGAS?",
+    "category": "专业细节",
+    "answerable": true,
+    "relevant_docs": [
+      "2309.15217"
+    ],
+    "evidence": [
+      {
+        "chunk_id": "2309.15217_3_0",
+        "doc_id": "2309.15217",
+        "page": 3,
+        "token_count": 386
+      },
+      {
+        "chunk_id": "2309.15217_5_0",
+        "doc_id": "2309.15217",
+        "page": 5,
+        "token_count": 386
+      }
+    ],
+    "reference_answer": "三项主要维度为忠实度、答案相关性和上下文相关性。",
+    "verified": false,
+    "ai_review_note": "表1也完整列出三项维度，适用于列举题。"
+  },
+  {
+    "question_id": "Q027",
+    "question": "What are the different types of reflection tokens in Self-RAG?",
+    "category": "专业细节",
+    "answerable": true,
+    "relevant_docs": [
+      "2310.11511"
+    ],
+    "evidence": [
+      {
+        "chunk_id": "2310.11511_17_0",
+        "doc_id": "2310.11511",
+        "page": 17,
+        "token_count": 386
+      }
+    ],
+    "reference_answer": "Retrieve决定检索、无需检索或沿用已有证据，ISREL判断段落相关性，ISSUP判断证据支持程度，ISUSE评价回答效用。",
+    "verified": false,
+    "ai_review_note": "附录列出四类反思标记，补充沿用已有证据的选项。"
+  },
+  {
+    "question_id": "Q028",
+    "question": "What exact electricity cost was paid to train Self-RAG?",
+    "category": "无答案问题",
+    "answerable": false,
+    "relevant_docs": [],
+    "evidence": [],
+    "reference_answer": "现有证据不足以确定训练Self-RAG实际支付的电费。",
+    "verified": false,
+    "ai_review_note": "全库未找到训练实付电费，不能用训练开销推算。"
+  },
+  {
+    "question_id": "Q029",
+    "question": "What was the exact purchase price of the hardware used to train DPR?",
+    "category": "无答案问题",
+    "answerable": false,
+    "relevant_docs": [],
+    "evidence": [],
+    "reference_answer": "现有证据不足以确定训练DPR所用硬件的实际购置价格。",
+    "verified": false,
+    "ai_review_note": "全库未找到购置价格，硬件规格不能证明实际支付金额。"
+  },
+  {
+    "question_id": "Q030",
+    "question": "What is the exact monthly maintenance cost of the original RAG system?",
+    "category": "无答案问题",
+    "answerable": false,
+    "relevant_docs": [],
+    "evidence": [],
+    "reference_answer": "现有证据不足以确定原始RAG系统每月的准确维护费用。",
+    "verified": false,
+    "ai_review_note": "全库未找到月维护费，训练成本不能替代维护费。"
+  }
+]

@@ -1,0 +1,434 @@
+{
+  "Q001": {
+    "question_id": "Q001",
+    "category": "基本概念",
+    "question": "What is retrieval-augmented generation?",
+    "answer": "检索增强生成（RAG）是一类结合预训练参数记忆与非参数记忆进行语言生成的模型[4]。通常，RAG系统由检索模块和基于LLM的生成模块组成，从参考文本数据库检索知识提供给LLM，从而降低幻觉风险[5]。在原始RAG中，参数记忆是预训练seq2seq模型，非参数记忆是Wikipedia的稠密向量索引，并通过预训练神经检索器访问[4]。",
+    "evaluation_model": "deepseek-flash",
+    "faithfulness": 1.0,
+    "context_relevance": 1.0,
+    "answer_relevancy": 0.8953953955427556,
+    "generated_questions": [
+      "What is retrieval-augmented generation (RAG) and what components does a typical RAG system include?",
+      "What is retrieval-augmented generation (RAG), and what components does a typical RAG system consist of?",
+      "What is retrieval-augmented generation (RAG), and what are its main components?"
+    ],
+    "evaluation_time": 25.447206199998618
+  },
+  "Q002": {
+    "question_id": "Q002",
+    "category": "基本概念",
+    "question": "What is dense passage retrieval?",
+    "answer": "密集段落检索（DPR）的目标是将大量文本段落索引到低维连续空间，以便在运行时高效检索与输入问题相关的前k个段落；它使用密集编码器将每个段落映射为d维实值向量，并为全部段落建立索引[1]。该检索可仅用密集表示实现，嵌入由少量问题和段落通过简单的双编码器框架学习得到[2]。",
+    "evaluation_model": "deepseek-flash",
+    "faithfulness": 1.0,
+    "context_relevance": 1.0,
+    "answer_relevancy": 0.884121406459354,
+    "generated_questions": [
+      "What is the goal of Dense Passage Retrieval (DPR), and how are passage embeddings represented?",
+      "What is the goal of dense passage retrieval (DPR)?",
+      "What is the goal of dense passage retrieval (DPR)?"
+    ],
+    "evaluation_time": 19.460452000002988
+  },
+  "Q003": {
+    "question_id": "Q003",
+    "category": "基本概念",
+    "question": "What is Fusion-in-Decoder?",
+    "answer": "Fusion-in-Decoder（FiD）是一种面向开放域问答的生成式方法：编码器分别独立处理“问题+每个检索段落”，解码器再对所有段落表示进行注意力融合并生成答案，即证据融合只发生在解码器中[1][2]。其设计使编码器每次只对一个上下文做自注意力，计算时间随段落数线性增长而非二次增长，从而可扩展到大量上下文；同时解码器联合处理多段表示，能更好聚合多段证据[1]。",
+    "evaluation_model": "deepseek-flash",
+    "faithfulness": 1.0,
+    "context_relevance": 1.0,
+    "answer_relevancy": 0.8619868168122027,
+    "generated_questions": [
+      "What is Fusion-in-Decoder (FiD), and where does evidence fusion occur in its architecture?",
+      "What is Fusion-in-Decoder (FiD), where does evidence fusion occur, and how does its design improve scalability with many contexts?",
+      "What is Fusion-in-Decoder (FiD), and where does evidence fusion occur in its architecture?"
+    ],
+    "evaluation_time": 24.28301320000901
+  },
+  "Q004": {
+    "question_id": "Q004",
+    "category": "基本概念",
+    "question": "What is the main purpose of RAGAS?",
+    "answer": "RAGAS 的主要目的是为检索增强生成（RAG）流水线提供**无参考自动评估框架**，通过一套指标评估检索系统识别相关上下文的能力、LLM 忠实利用上下文的能力以及生成质量等维度，且无需依赖人工标注的真实答案，从而支持更快的评估周期[1][3]。",
+    "evaluation_model": "deepseek-flash",
+    "faithfulness": 1.0,
+    "context_relevance": 1.0,
+    "answer_relevancy": 0.9999999999999579,
+    "generated_questions": [
+      "What is the main purpose of RAGAS?",
+      "What is the main purpose of RAGAS?",
+      "What is the main purpose of RAGAS?"
+    ],
+    "evaluation_time": 15.422579699989
+  },
+  "Q005": {
+    "question_id": "Q005",
+    "category": "基本概念",
+    "question": "What is Self-RAG?",
+    "answer": "Self-RAG 是“自反思检索增强生成”（Self-Reflective Retrieval-Augmented Generation）框架，旨在通过检索与自反思提升语言模型生成质量和事实性[1]。它训练单个任意语言模型按需自适应检索段落，并生成和反思所检索段落及自身生成内容，使用称为反思令牌（reflection tokens）的特殊令牌[1][2]。反思令牌分为检索令牌和批评令牌，用于指示是否需要检索以及生成质量[3][4]。生成反思令牌使模型在推理阶段可控，从而根据不同任务要求调整行为[1]。文献称其7B和13B模型在多种任务上显著优于最先进LLM和检索增强模型[1]。",
+    "evaluation_model": "deepseek-flash",
+    "faithfulness": 1.0,
+    "context_relevance": 1.0,
+    "answer_relevancy": 0.7793869435323627,
+    "generated_questions": [
+      "What is the Self-RAG framework and what are reflection tokens used for?",
+      "What is Self-RAG and how does it improve language model generation quality and factuality?",
+      "What is Self-RAG and how does it use reflection tokens to improve generation?"
+    ],
+    "evaluation_time": 20.976911299992935
+  },
+  "Q006": {
+    "question_id": "Q006",
+    "category": "基本概念",
+    "question": "What are parametric and non-parametric memory in RAG?",
+    "answer": "在RAG中，参数记忆是预训练的seq2seq transformer（如BART）所存储的知识[1]；非参数记忆是Wikipedia的稠密向量索引，由预训练神经检索器（DPR）访问[1]。RAG将二者结合：检索器根据输入返回潜在文档，生成器再基于这些文档与输入生成输出[1]。非参数记忆可引导生成，调取参数记忆中的特定知识[2][5]；且其索引可替换以更新知识而无需重新训练[3][4]。",
+    "evaluation_model": "deepseek-flash",
+    "faithfulness": 1.0,
+    "context_relevance": 1.0,
+    "answer_relevancy": 0.9748666733266744,
+    "generated_questions": [
+      "What are parametric memory and non-parametric memory in RAG, and how does RAG combine them?",
+      "What are parameter memory and non-parametric memory in RAG, and how does RAG combine them?",
+      "What are parametric and non-parametric memory in RAG, and how does RAG combine them?"
+    ],
+    "evaluation_time": 17.89800760000071
+  },
+  "Q007": {
+    "question_id": "Q007",
+    "category": "方法原理",
+    "question": "How does DPR encode questions and passages?",
+    "answer": "DPR使用两个独立的BERT网络（base、uncased）分别编码问题和段落，并取[CLS] token的表示作为输出，维度d=768[1]。段落编码器 \\(E_P(\\cdot)\\) 将每个文本段落映射为d维向量，并为全部段落建立索引[2]；运行时问题编码器 \\(E_Q(\\cdot)\\) 将输入问题映射为d维向量，检索与问题向量最接近的k个段落[1]。问题与段落的相似度定义为二者向量的点积：\\(\\mathrm{sim}(q,p)=E_Q(q)^\\top E_P(p)\\)[1]。文献[3]同样说明，DPR中问题和段落由两个BERT网络表示为稠密向量，排序函数为点积，并使用FAISS进行近似最近邻检索。",
+    "evaluation_model": "deepseek-flash",
+    "faithfulness": 0.8333333333333334,
+    "context_relevance": 1.0,
+    "answer_relevancy": 0.9171467266666719,
+    "generated_questions": [
+      "How does DPR encode questions and passages, and how does it compute their similarity?",
+      "How does DPR encode questions and passages, and how is similarity between them computed?",
+      "How does DPR encode questions and passages, and how does it compute similarity for retrieval?"
+    ],
+    "evaluation_time": 73.7437651999935
+  },
+  "Q008": {
+    "question_id": "Q008",
+    "category": "方法原理",
+    "question": "How does RAG combine retrieval and generation?",
+    "answer": "RAG将检索与生成组合为端到端概率模型：检索器（DPR）依据输入检索并返回潜在文档，生成器（预训练seq2seq模型BART）再以这些潜在文档和输入为条件生成输出；两者联合学习，并通过top-K近似对潜在文档做边缘化，可按整个输出或逐token选择文档[2]。其参数记忆是预训练生成模型，非参数记忆是Wikipedia稠密向量索引，由预训练神经检索器访问[2]。文献还指出RAG是混合生成模型，可访问参数与非参数记忆，且检索索引可热替换而无需重训练[1]。RAG系统由检索模块和基于LLM的生成模块组成，为LLM提供参考文本数据库知识以降低幻觉[3]。",
+    "evaluation_model": "deepseek-flash",
+    "faithfulness": 1.0,
+    "context_relevance": 1.0,
+    "answer_relevancy": 0.9639991127710393,
+    "generated_questions": [
+      "How does RAG combine retrieval and generation, and what types of memory does it use?",
+      "How does RAG combine retrieval and generation, and what are its components?",
+      "How does RAG combine retrieval and generation, and what types of memory does it use?"
+    ],
+    "evaluation_time": 29.380546300002607
+  },
+  "Q009": {
+    "question_id": "Q009",
+    "category": "方法原理",
+    "question": "How does Fusion-in-Decoder process multiple passages?",
+    "answer": "Fusion-in-Decoder 在编码器中独立处理每个“问题+段落”，得到各段落的表示；随后解码器对所有检索段落表示的拼接进行注意力，即仅在解码器中联合融合证据[1][2]。这种“编码器独立、解码器联合”的方式，使模型能扩展到大量上下文，计算时间随段落数线性增长而非二次增长[1]；同时，解码器联合处理段落有助于更好地聚合来自多个段落的证据[1]。文献还指出，随着检索段落数量增加，性能显著提升[2]。",
+    "evaluation_model": "deepseek-flash",
+    "faithfulness": 1.0,
+    "context_relevance": 1.0,
+    "answer_relevancy": 0.9490101008212325,
+    "generated_questions": [
+      "How does Fusion-in-Decoder process and combine information from multiple retrieved passages?",
+      "How does Fusion-in-Decoder process retrieved passages and combine evidence across them?",
+      "How does Fusion-in-Decoder process and fuse multiple retrieved passages?"
+    ],
+    "evaluation_time": 23.924133799991978
+  },
+  "Q010": {
+    "question_id": "Q010",
+    "category": "方法原理",
+    "question": "How does RAGAS evaluate answer faithfulness?",
+    "answer": "RAGAS将“忠实度”定义为：答案应扎根于给定上下文，答案中的声明应能从上下文推断；无法由上下文推出的声明应被惩罚[4]。它通过提示LLM进行无参考的自动评估[4]。在WikiEval成对比较中，RAGAS的忠实度判断与人类标注一致率为0.95[3]。但文献未完整披露RAGAS内部忠实度计算步骤（如声明分解与验证），因此无法进一步说明具体算法；第5页的0—10打分提示属于GPT Score基线，并非RAGAS方法[1]。",
+    "evaluation_model": "deepseek-flash",
+    "faithfulness": 0.4444444444444444,
+    "context_relevance": 1.0,
+    "answer_relevancy": 0.8484233559149706,
+    "generated_questions": [
+      "How does RAGAS define faithfulness, and how well do its faithfulness judgments align with human annotations?",
+      "How does RAGAS define faithfulness, and how well do its faithfulness judgments align with human annotations in WikiEval?",
+      "How does RAGAS define faithfulness and how is it evaluated?"
+    ],
+    "evaluation_time": 30.967562400001043
+  },
+  "Q011": {
+    "question_id": "Q011",
+    "category": "方法原理",
+    "question": "How does Self-RAG decide when to retrieve evidence?",
+    "answer": "Self-RAG通过生成“Retrieve”反思标记来决定何时检索：给定输入及此前生成内容，由生成模型预测是否需要检索[1][3]。该标记有三类：Yes表示需要事实依据、应检索；No表示无需检索或检索不会增强生成；continue表示可继续使用此前已检索的证据[3]。推理算法中，若预测为Yes，则调用检索器获取相关段落；若为No，则直接生成[1]。此外，框架支持阈值控制：若“Retrieve=Yes”在所有Retrieve输出词上的归一化概率超过设定阈值，就触发检索[4]。因此，它是动态、按需决定，而非固定检索[2][4]。",
+    "evaluation_model": "deepseek-flash",
+    "faithfulness": 1.0,
+    "context_relevance": 1.0,
+    "answer_relevancy": 0.9123453006208143,
+    "generated_questions": [
+      "How does Self-RAG decide when to retrieve information?",
+      "How does Self-RAG decide when to retrieve information, and what are the three types of Retrieve reflection tokens?",
+      "How does Self-RAG decide when to retrieve information?"
+    ],
+    "evaluation_time": 24.13066550000076
+  },
+  "Q012": {
+    "question_id": "Q012",
+    "category": "方法原理",
+    "question": "How does Self-RAG use reflection tokens?",
+    "answer": "SELF-RAG将反射token分为检索token和批评token：前者判断是否需要检索，并按需调用检索器[4]；后者在生成每个片段后评估输出的相关性、支持性或完整性，作为生成输出的一部分[1][3]。训练时，反射token由critic模型离线插入语料，并统一为扩展词表上的下一token预测[3]。推理时，反射token预测可定义硬/软约束，支持可定制解码；并通过段级beam search，以反射token概率的加权线性和作为片段分数，从而调整检索频率并适应用户偏好[2]。因此，反射token用于按需检索、自评生成质量和可控生成[1][2]。",
+    "evaluation_model": "deepseek-flash",
+    "faithfulness": 0.9411764705882353,
+    "context_relevance": 1.0,
+    "answer_relevancy": 0.9634942919777153,
+    "generated_questions": [
+      "What are reflection tokens used for in SELF-RAG?",
+      "What roles do reflection tokens play in SELF-RAG?",
+      "What roles do reflection tokens play in SELF-RAG?"
+    ],
+    "evaluation_time": 25.65187120000337
+  },
+  "Q013": {
+    "question_id": "Q013",
+    "category": "实验结果",
+    "question": "How does DPR perform compared with BM25 on open-domain QA?",
+    "answer": "在开放域问答中，现有文献表明DPR总体优于BM25[1][3]。具体而言：除SQuAD外，DPR检索到的段落更可能抽取出正确答案[2]；检索Top-k准确率在除SQuAD外所有数据集上DPR均更好，且k较小时差距明显，如Natural Questions的Top-20为78.4% vs. 59.1%[5]。定性上，BM25对高选择性关键词敏感，但难以捕捉词汇变化或语义关系；DPR更擅长语义表示，但可能对罕见显著短语表示能力不足[1][3]。效率上，DPR处理995.0问题/秒（每问题返回Top 100段落），BM25/Lucene为23.7问题/秒/CPU线程，但DPR稠密向量索引构建成本更高[1]。",
+    "evaluation_model": "deepseek-flash",
+    "faithfulness": 1.0,
+    "context_relevance": 1.0,
+    "answer_relevancy": 0.8935044761389609,
+    "generated_questions": [
+      "How does DPR compare to BM25 in open-domain question answering?",
+      "In open-domain question answering, how does DPR compare with BM25 in retrieval effectiveness and efficiency?",
+      "In open-domain question answering, how does DPR compare with BM25 in retrieval accuracy and efficiency?"
+    ],
+    "evaluation_time": 27.135292400002072
+  },
+  "Q014": {
+    "question_id": "Q014",
+    "category": "实验结果",
+    "question": "What experimental improvements does RAG achieve on knowledge-intensive tasks?",
+    "answer": "实验改进包括：RAG在开放域问答NQ、WebQuestions、CuratedTrec上达到当时最优，在TriviaQA上显著优于专用预训练方法；无约束生成优于抽取式方法[2][5]。在MS-MARCO和Jeopardy生成中，输出比BART基线更事实、具体、多样；FEVER事实验证距强检索监督的最优流水线4.3%以内；非参数记忆可替换以更新知识[2][5]。SELF-RAG在开放域QA、推理和事实核查上优于ChatGPT及检索增强Llama2-chat，长文本生成的事实性与引用准确率显著提升；在六项任务上显著优于更大预训练/指令微调LLM及主流RAG方法，并具更高引用准确率[1][3]。",
+    "evaluation_model": "deepseek-flash",
+    "faithfulness": 1.0,
+    "context_relevance": 1.0,
+    "answer_relevancy": 0.8620852800030322,
+    "generated_questions": [
+      "What experimental improvements and results were achieved by RAG and SELF-RAG across question answering, fact verification, and long-form generation tasks?",
+      "What experimental improvements did RAG and SELF-RAG achieve in open-domain question answering, text generation, and fact verification?",
+      "What experimental improvements did RAG achieve in open-domain question answering, generation, fact verification, and long-form generation?"
+    ],
+    "evaluation_time": 33.32266780000646
+  },
+  "Q015": {
+    "question_id": "Q015",
+    "category": "实验结果",
+    "question": "How does the number of retrieved passages affect Fusion-in-Decoder performance?",
+    "answer": "随检索段落数增加，Fusion-in-Decoder 的性能提升：作者指出当检索段落数增加时性能显著改善[3]；从10段增至100段，TriviaQA 提升约6%，NaturalQuestions 提升约3.5%[5]。这表明生成式模型能较好融合多段证据，而多数抽取式模型约在10–20段达到峰值[5]。但训练段落数也影响效果：减少训练段落数会降低准确率；先用较少段落训练、再用100段微调可缩小差距[5]。",
+    "evaluation_model": "deepseek-flash",
+    "faithfulness": 1.0,
+    "context_relevance": 1.0,
+    "answer_relevancy": 0.9790060093881356,
+    "generated_questions": [
+      "How does Fusion-in-Decoder performance change as the number of retrieved passages increases?",
+      "How does Fusion-in-Decoder performance change as the number of retrieved passages increases, and how does the number of training passages affect it?",
+      "How does Fusion-in-Decoder performance change as the number of retrieved passages increases?"
+    ],
+    "evaluation_time": 22.829124600000796
+  },
+  "Q016": {
+    "question_id": "Q016",
+    "category": "实验结果",
+    "question": "How well do RAGAS metrics agree with human judgments?",
+    "answer": "在 WikiEval 的成对比较中，RAGAS 指标与人类标注的一致率（accuracy）为：faithfulness 0.95、answer relevance 0.78、context relevance 0.70[1]。文献指出 RAGAS 预测与人类预测总体紧密一致，尤其 faithfulness 和 answer relevance[3]，且比 GPT Score、GPT Ranking 更接近人类判断[5]。其中 answer relevance 一致率较低，主要因候选答案差异常很细微；context relevance 是最难评估的维度[5]。因此，RAGAS 与人类判断一致性较高，但不同维度存在差异。",
+    "evaluation_model": "deepseek-flash",
+    "faithfulness": 1.0,
+    "context_relevance": 1.0,
+    "answer_relevancy": 0.8566073550528658,
+    "generated_questions": [
+      "What is the agreement rate between RAGAS metrics and human annotations in WikiEval pairwise comparisons?",
+      "What are the agreement rates between RAGAS metrics and human annotations in WikiEval pairwise comparisons for faithfulness, answer relevance, and context relevance?",
+      "How consistent are RAGAS metrics with human annotations in WikiEval pairwise comparisons?"
+    ],
+    "evaluation_time": 24.78483469999628
+  },
+  "Q017": {
+    "question_id": "Q017",
+    "category": "实验结果",
+    "question": "How does Self-RAG perform on long-form generation tasks?",
+    "answer": "现有文献表明，Self-RAG在长文本生成任务中能显著提升事实性与引用准确性：相对于ChatGPT和检索增强的Llama2-chat，其事实性和引用准确性有显著增益[1]。在包括推理和长文本生成在内的六个任务上，Self-RAG显著优于参数更多的预训练/指令微调LLM及广泛采用的RAG方法，并具有更高的引用准确性[2]。此外，其推理时可定制解码，能够平衡引用精度与完整性之间的权衡[2]。文献未提供长文本生成任务的具体数值结果。",
+    "evaluation_model": "deepseek-flash",
+    "faithfulness": 0.8888888888888888,
+    "context_relevance": 1.0,
+    "answer_relevancy": 0.9129525631949384,
+    "generated_questions": [
+      "What does existing literature indicate about Self-RAG's performance on long-text generation tasks?",
+      "What does existing literature show about Self-RAG's performance on long-text generation tasks?",
+      "What does existing literature show about Self-RAG's performance in long-form generation tasks?"
+    ],
+    "evaluation_time": 31.73237430000154
+  },
+  "Q018": {
+    "question_id": "Q018",
+    "category": "实验结果",
+    "question": "What improvements does Self-RAG achieve in citation precision?",
+    "answer": "Self-RAG 在引用精确率（citation precision）上的改进包括：在 ASQA 上，其引用精确率和召回率显著高于除 ChatGPT 外的所有模型，并且在引用精确率上甚至超过 ChatGPT；该指标衡量模型生成的声明是否完全由所引证据支持[1]。总体而言，Self-RAG 相对先进 LLM 和检索增强模型显著提升了引用准确性[2][3]。此外，提高推理时 ISSUP 权重可对引用精确率产生正向影响[5]；增加训练数据量在 ASQA 引用精确率上通常也呈上升趋势[4]。",
+    "evaluation_model": "deepseek-flash",
+    "faithfulness": 1.0,
+    "context_relevance": 1.0,
+    "answer_relevancy": 0.9953732423912561,
+    "generated_questions": [
+      "What improvements does Self-RAG make in citation precision?",
+      "What improvements does Self-RAG make in citation precision?",
+      "What improvements does Self-RAG make in citation precision?"
+    ],
+    "evaluation_time": 39.07880149999983
+  },
+  "Q019": {
+    "question_id": "Q019",
+    "category": "跨论文对比",
+    "question": "How do DPR and RAG differ in their main objectives?",
+    "answer": "DPR的主要目标是：将大量文本段落编码并索引到低维连续空间，以便在运行时高效检索与输入问题最相关的 top-k 段落，供下游 reader 使用[3]。RAG则将检索与生成结合，面向开放域问答生成答案；它强调生成灵活性，并可由检索到的多个文档内容支持答案生成，而不必依赖重排序器或抽取式 reader[1][2]。RAG的检索组件基于DPR[1]。因此，DPR侧重“高效段落检索”，RAG侧重“检索增强的答案生成”。",
+    "evaluation_model": "deepseek-flash",
+    "faithfulness": 1.0,
+    "context_relevance": 1.0,
+    "answer_relevancy": 0.9759990878468866,
+    "generated_questions": [
+      "What is the main difference between DPR and RAG in terms of their objectives?",
+      "What is the main difference between DPR and RAG in terms of their goals?",
+      "What is the main difference between DPR and RAG in terms of their objectives?"
+    ],
+    "evaluation_time": 25.933809900001506
+  },
+  "Q020": {
+    "question_id": "Q020",
+    "category": "跨论文对比",
+    "question": "How does Self-RAG differ from conventional RAG?",
+    "answer": "Self-RAG 与传统 RAG 的主要区别在于：\n\n1. **按需检索**：传统 RAG 通常固定检索若干文档而不判断必要性；Self-RAG 先判断是否需要检索，若需要才调用检索器[5][3]。\n\n2. **自反思与自我评估**：Self-RAG 生成反思 token，对检索相关性、输出支持度和完整性等进行自评，并用 critique token 选择更佳输出[5][4][1]。\n\n3. **细粒度筛选而非盲目使用检索结果**：传统 RAG 常直接使用 top passages；Self-RAG 会评估段落相关性并基于多准则选择生成，而非仅依赖相关性分数或全部使用检索结果[2][4]。\n\n4. **可验证性**：Self-RAG 为生成片段提供引用及“是否受段落支持”的自评，便于事实核验[3]。",
+    "evaluation_model": "deepseek-flash",
+    "faithfulness": 1.0,
+    "context_relevance": 1.0,
+    "answer_relevancy": 0.9717722294191059,
+    "generated_questions": [
+      "What are the main differences between Self-RAG and traditional RAG?",
+      "What are the main differences between Self-RAG and traditional RAG?",
+      "What are the main differences between Self-RAG and traditional RAG?"
+    ],
+    "evaluation_time": 32.561580900008266
+  },
+  "Q021": {
+    "question_id": "Q021",
+    "category": "跨论文对比",
+    "question": "How do RAG and Fusion-in-Decoder integrate retrieved passages differently?",
+    "answer": "现有文献仅明确描述 Fusion-in-Decoder（FiD）的整合方式：编码器独立处理每个检索段落，解码器对所有段落表示拼接后做注意力，即“证据融合仅在解码器中进行”[1]；这种“编码器独立、解码器联合”的方式不同于 Lewis et al.（2020）的 RAG[1]。但所提供文献未具体说明 RAG 如何整合检索段落，因此无法依据现有文献完整回答二者整合方式的差异。现有文献证据不足，无法回答 RAG 的具体整合机制。",
+    "evaluation_model": "deepseek-flash",
+    "faithfulness": 0.75,
+    "context_relevance": 0.5,
+    "answer_relevancy": 0.0,
+    "generated_questions": [
+      "How does RAG integrate retrieved passages compared with Fusion-in-Decoder?",
+      "How does Fusion-in-Decoder integrate retrieved passages, and how does this differ from how RAG integrates retrieved passages?",
+      "How does RAG integrate retrieved passages compared with Fusion-in-Decoder (FiD)?"
+    ],
+    "evaluation_time": 25.39300440000079
+  },
+  "Q022": {
+    "question_id": "Q022",
+    "category": "跨论文对比",
+    "question": "How do RAGAS and Self-RAG address factual accuracy differently?",
+    "answer": "现有文献证据不足，无法回答该问题。提供的文献未涉及 RAGAS，因而无法比较二者在事实准确性上的不同处理。仅就 Self-RAG 而言，文献称其通过按需检索与自反思提升事实准确性和引用准确性[1][3]；其生成检索与批判 token，评估检索必要性、证据相关性及输出是否受证据支持[3][5]，并较其他模型更少生成未包含于所提供证据的答案[4]。但这些不能用于推断 RAGAS 的做法。",
+    "evaluation_model": "deepseek-flash",
+    "faithfulness": 0.875,
+    "context_relevance": 0.5,
+    "answer_relevancy": 0.0,
+    "generated_questions": [
+      "How do RAGAS and Self-RAG differ in their handling of factual accuracy?",
+      "How do RAGAS and Self-RAG differ in their handling of factual accuracy?",
+      "How do RAGAS and Self-RAG differ in their handling of factual accuracy according to the provided literature?"
+    ],
+    "evaluation_time": 28.574298100000306
+  },
+  "Q023": {
+    "question_id": "Q023",
+    "category": "跨论文对比",
+    "question": "What roles do dense retrieval and generative readers play in open-domain QA?",
+    "answer": "文献表明，开放域QA常采用两阶段框架：检索器先选出少量可能含答案的候选上下文，机器读者再检查这些上下文并抽取答案[4][5]。稠密检索的作用是以稠密表示高效检索相关段落；其优势在于可匹配语义相关但无精确词项重合的文本，与稀疏检索互补[3][5]。DPR仅用少量问题—段落学习双编码器，在top-20段落检索准确率上较Lucene-BM25绝对提升9%–19%，并帮助端到端QA系统取得多个基准的最新结果[2]。但文献未讨论“生成式读者”的作用；现有证据不足，无法回答该部分。",
+    "evaluation_model": "deepseek-flash",
+    "faithfulness": 0.8181818181818182,
+    "context_relevance": 0.5,
+    "answer_relevancy": 0.8672701155157085,
+    "generated_questions": [
+      "What is the role of dense retrieval in open-domain question answering, and what improvement did DPR achieve over Lucene-BM25?",
+      "What are the two stages of the open-domain QA framework described, and what role does dense retrieval play?",
+      "What role does dense retrieval play in open-domain question answering, and what evidence supports DPR's effectiveness?"
+    ],
+    "evaluation_time": 34.18303919999016
+  },
+  "Q024": {
+    "question_id": "Q024",
+    "category": "专业细节",
+    "question": "What is the difference between RAG-Sequence and RAG-Token?",
+    "answer": "RAG-Sequence 对每个目标 token 使用**同一篇**检索文档，即把检索文档视为单一潜变量，先对文档边缘化再生成完整序列[1]。RAG-Token 则可为**每个目标 token 抽取不同文档**并分别边缘化，因而可从多篇文档中选择内容[1][2]。形式上，RAG-Sequence 是“对文档求和后连乘各 token 概率”，RAG-Token 是“每个 token 内对文档求和再连乘”[1][2]。当目标序列长度为1（如序列分类）时，两者等价[2]。此外，文献指出 RAG-Sequence 的生成多样性高于 RAG-Token[3]。",
+    "evaluation_model": "deepseek-flash",
+    "faithfulness": 0.8,
+    "context_relevance": 1.0,
+    "answer_relevancy": 0.9999999999999328,
+    "generated_questions": [
+      "What is the difference between RAG-Sequence and RAG-Token?",
+      "What is the difference between RAG-Sequence and RAG-Token?",
+      "What is the difference between RAG-Sequence and RAG-Token?"
+    ],
+    "evaluation_time": 28.864382100000512
+  },
+  "Q025": {
+    "question_id": "Q025",
+    "category": "专业细节",
+    "question": "How are in-batch negatives used in DPR training?",
+    "answer": "在 DPR 训练中，in-batch negatives 是复用同一批次中已有的负例段落，而不是新建负例；这样可产生更多问答对、增加训练样本，且内存高效[1][3]。随着 batch size 增大，准确率持续提升[1]。还可加入高 BM25 分数但不含答案的“hard”负例，作为同一批次所有问题的负例[1]；DPR 主实验采用 in-batch negative 设置，batch size 为 128，并为每个问题额外加入 1 个 BM25 负例[4][5]。实验发现加入 1 个 BM25 负例显著提升，加入 2 个不再进一步提升[1][2]。",
+    "evaluation_model": "deepseek-flash",
+    "faithfulness": 1.0,
+    "context_relevance": 1.0,
+    "answer_relevancy": 0.9498855267941164,
+    "generated_questions": [
+      "How are in-batch negatives used in DPR training, and what effect do additional BM25 negatives have?",
+      "How are in-batch negatives used in DPR training, and how does increasing the batch size affect accuracy?",
+      "What are in-batch negatives in DPR training and how are BM25 hard negatives used with them?"
+    ],
+    "evaluation_time": 22.934506199999305
+  },
+  "Q026": {
+    "question_id": "Q026",
+    "category": "专业细节",
+    "question": "What are the main evaluation dimensions proposed by RAGAS?",
+    "answer": "RAGAS 提出的主要评价维度有三个[1]：\n\n1. **忠实性（faithfulness）**：答案是否以检索到的上下文为依据[1]；\n2. **答案相关性（answer relevance）**：答案是否针对并回应问题[1]；\n3. **上下文相关性（context relevance）**：检索到的上下文是否足够聚焦[1]。\n\n文献指出，RAGAS 是这三个质量维度的实现框架，可在无真实标注的情况下评估 RAG 系统[1]。",
+    "evaluation_model": "deepseek-flash",
+    "faithfulness": 1.0,
+    "context_relevance": 1.0,
+    "answer_relevancy": 0.9884017200965527,
+    "generated_questions": [
+      "What are the main evaluation dimensions proposed by RAGAS?",
+      "What are the three main evaluation dimensions proposed by RAGAS?",
+      "What are the main evaluation dimensions proposed by RAGAS?"
+    ],
+    "evaluation_time": 17.037672800004657
+  },
+  "Q027": {
+    "question_id": "Q027",
+    "category": "专业细节",
+    "question": "What are the different types of reflection tokens in Self-RAG?",
+    "answer": "Self-RAG 的 reflection tokens 分为四类[2][4]：  \n1. **Retrieve**：取值为 yes/no/continue，决定是否需要检索或继续使用已检索证据[2][4]；  \n2. **ISREL**：取值为 relevant/irrelevant，判断检索段落是否与输入相关[2][4]；  \n3. **ISSUP**：取值为 fully supported/partially supported/no support，判断输出是否被证据支持[2][4]；  \n4. **ISUSE**：取值为 5、4、3、2、1，判断回答对输入是否有用[2][4]。  \n\n其中后三类属于 critique tokens，用于自评生成质量；Retrieve 用于决定检索需求[1][2]。",
+    "evaluation_model": "deepseek-flash",
+    "faithfulness": 1.0,
+    "context_relevance": 1.0,
+    "answer_relevancy": 0.9767323674033114,
+    "generated_questions": [
+      "What are the categories of reflection tokens in Self-RAG?",
+      "What are the four types of reflection tokens in Self-RAG?",
+      "What are the four types of reflection tokens in Self-RAG, and what does each type indicate?"
+    ],
+    "evaluation_time": 21.71674570000323
+  }
+}

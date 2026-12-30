@@ -1,0 +1,1802 @@
+[
+  {
+    "question_id": "Q001",
+    "query": "What is retrieval-augmented generation?",
+    "answer": "检索增强生成（RAG）是一类结合预训练参数记忆与非参数记忆进行语言生成的模型[4]。通常，RAG系统由检索模块和基于LLM的生成模块组成，从参考文本数据库检索知识提供给LLM，从而降低幻觉风险[5]。在原始RAG中，参数记忆是预训练seq2seq模型，非参数记忆是Wikipedia的稠密向量索引，并通过预训练神经检索器访问[4]。",
+    "generation_time": 2.576960300000792,
+    "usage": {
+      "completion_tokens": 364,
+      "prompt_tokens": 1513,
+      "total_tokens": 1877,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 268,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 1280,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_cache_hit_tokens": 1280,
+      "prompt_cache_miss_tokens": 233
+    },
+    "results": [
+      {
+        "chunk_id": "2004.04906_10_4",
+        "doc_id": "2004.04906",
+        "page": 10,
+        "rerank_score": 6.643852710723877
+      },
+      {
+        "chunk_id": "2310.11511_1_2",
+        "doc_id": "2310.11511",
+        "page": 1,
+        "rerank_score": 6.272215843200684
+      },
+      {
+        "chunk_id": "2310.11511_12_3",
+        "doc_id": "2310.11511",
+        "page": 12,
+        "rerank_score": 5.82186222076416
+      },
+      {
+        "chunk_id": "2005.11401_1_0",
+        "doc_id": "2005.11401",
+        "page": 1,
+        "rerank_score": 5.618960857391357
+      },
+      {
+        "chunk_id": "2309.15217_1_0",
+        "doc_id": "2309.15217",
+        "page": 1,
+        "rerank_score": 4.866515159606934
+      }
+    ]
+  },
+  {
+    "question_id": "Q002",
+    "query": "What is dense passage retrieval?",
+    "answer": "密集段落检索（DPR）的目标是将大量文本段落索引到低维连续空间，以便在运行时高效检索与输入问题相关的前k个段落；它使用密集编码器将每个段落映射为d维实值向量，并为全部段落建立索引[1]。该检索可仅用密集表示实现，嵌入由少量问题和段落通过简单的双编码器框架学习得到[2]。",
+    "generation_time": 2.164234400001078,
+    "usage": {
+      "completion_tokens": 265,
+      "prompt_tokens": 1626,
+      "total_tokens": 1891,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 182,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1626
+    },
+    "results": [
+      {
+        "chunk_id": "2004.04906_2_3",
+        "doc_id": "2004.04906",
+        "page": 2,
+        "rerank_score": 6.945205211639404
+      },
+      {
+        "chunk_id": "2004.04906_1_0",
+        "doc_id": "2004.04906",
+        "page": 1,
+        "rerank_score": 6.137201309204102
+      },
+      {
+        "chunk_id": "2004.04906_4_3",
+        "doc_id": "2004.04906",
+        "page": 4,
+        "rerank_score": 4.791003227233887
+      },
+      {
+        "chunk_id": "2004.04906_9_1",
+        "doc_id": "2004.04906",
+        "page": 9,
+        "rerank_score": 4.466985702514648
+      },
+      {
+        "chunk_id": "2004.04906_8_1",
+        "doc_id": "2004.04906",
+        "page": 8,
+        "rerank_score": 4.296358585357666
+      }
+    ]
+  },
+  {
+    "question_id": "Q003",
+    "query": "What is Fusion-in-Decoder?",
+    "answer": "Fusion-in-Decoder（FiD）是一种面向开放域问答的生成式方法：编码器分别独立处理“问题+每个检索段落”，解码器再对所有段落表示进行注意力融合并生成答案，即证据融合只发生在解码器中[1][2]。其设计使编码器每次只对一个上下文做自注意力，计算时间随段落数线性增长而非二次增长，从而可扩展到大量上下文；同时解码器联合处理多段表示，能更好聚合多段证据[1]。",
+    "generation_time": 2.1571585000001505,
+    "usage": {
+      "completion_tokens": 242,
+      "prompt_tokens": 1884,
+      "total_tokens": 2126,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 137,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1884
+    },
+    "results": [
+      {
+        "chunk_id": "2007.01282_3_2",
+        "doc_id": "2007.01282",
+        "page": 3,
+        "rerank_score": 5.29297399520874
+      },
+      {
+        "chunk_id": "2007.01282_2_0",
+        "doc_id": "2007.01282",
+        "page": 2,
+        "rerank_score": 3.312562942504883
+      },
+      {
+        "chunk_id": "2007.01282_4_2",
+        "doc_id": "2007.01282",
+        "page": 4,
+        "rerank_score": 2.836827039718628
+      },
+      {
+        "chunk_id": "2007.01282_4_0",
+        "doc_id": "2007.01282",
+        "page": 4,
+        "rerank_score": 2.0650291442871094
+      },
+      {
+        "chunk_id": "2007.01282_4_1",
+        "doc_id": "2007.01282",
+        "page": 4,
+        "rerank_score": -0.9616081714630127
+      }
+    ]
+  },
+  {
+    "question_id": "Q004",
+    "query": "What is the main purpose of RAGAS?",
+    "answer": "RAGAS 的主要目的是为检索增强生成（RAG）流水线提供**无参考自动评估框架**，通过一套指标评估检索系统识别相关上下文的能力、LLM 忠实利用上下文的能力以及生成质量等维度，且无需依赖人工标注的真实答案，从而支持更快的评估周期[1][3]。",
+    "generation_time": 2.327125800000431,
+    "usage": {
+      "completion_tokens": 271,
+      "prompt_tokens": 1830,
+      "total_tokens": 2101,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 202,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1830
+    },
+    "results": [
+      {
+        "chunk_id": "2309.15217_1_0",
+        "doc_id": "2309.15217",
+        "page": 1,
+        "rerank_score": 1.356907606124878
+      },
+      {
+        "chunk_id": "2309.15217_2_0",
+        "doc_id": "2309.15217",
+        "page": 2,
+        "rerank_score": 0.3449838161468506
+      },
+      {
+        "chunk_id": "2309.15217_5_2",
+        "doc_id": "2309.15217",
+        "page": 5,
+        "rerank_score": -0.7160018682479858
+      },
+      {
+        "chunk_id": "2005.11401_10_0",
+        "doc_id": "2005.11401",
+        "page": 10,
+        "rerank_score": -1.8716862201690674
+      },
+      {
+        "chunk_id": "2309.15217_1_2",
+        "doc_id": "2309.15217",
+        "page": 1,
+        "rerank_score": -2.8709354400634766
+      }
+    ]
+  },
+  {
+    "question_id": "Q005",
+    "query": "What is Self-RAG?",
+    "answer": "Self-RAG 是“自反思检索增强生成”（Self-Reflective Retrieval-Augmented Generation）框架，旨在通过检索与自反思提升语言模型生成质量和事实性[1]。它训练单个任意语言模型按需自适应检索段落，并生成和反思所检索段落及自身生成内容，使用称为反思令牌（reflection tokens）的特殊令牌[1][2]。反思令牌分为检索令牌和批评令牌，用于指示是否需要检索以及生成质量[3][4]。生成反思令牌使模型在推理阶段可控，从而根据不同任务要求调整行为[1]。文献称其7B和13B模型在多种任务上显著优于最先进LLM和检索增强模型[1]。",
+    "generation_time": 2.1870400000007066,
+    "usage": {
+      "completion_tokens": 291,
+      "prompt_tokens": 1860,
+      "total_tokens": 2151,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 144,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1860
+    },
+    "results": [
+      {
+        "chunk_id": "2310.11511_1_0",
+        "doc_id": "2310.11511",
+        "page": 1,
+        "rerank_score": 5.897585391998291
+      },
+      {
+        "chunk_id": "2310.11511_2_1",
+        "doc_id": "2310.11511",
+        "page": 2,
+        "rerank_score": 5.228578567504883
+      },
+      {
+        "chunk_id": "2310.11511_1_2",
+        "doc_id": "2310.11511",
+        "page": 1,
+        "rerank_score": 4.861970901489258
+      },
+      {
+        "chunk_id": "2310.11511_17_0",
+        "doc_id": "2310.11511",
+        "page": 17,
+        "rerank_score": 3.2035014629364014
+      },
+      {
+        "chunk_id": "2310.11511_10_2",
+        "doc_id": "2310.11511",
+        "page": 10,
+        "rerank_score": 3.1910853385925293
+      }
+    ]
+  },
+  {
+    "question_id": "Q006",
+    "query": "What are parametric and non-parametric memory in RAG?",
+    "answer": "在RAG中，参数记忆是预训练的seq2seq transformer（如BART）所存储的知识[1]；非参数记忆是Wikipedia的稠密向量索引，由预训练神经检索器（DPR）访问[1]。RAG将二者结合：检索器根据输入返回潜在文档，生成器再基于这些文档与输入生成输出[1]。非参数记忆可引导生成，调取参数记忆中的特定知识[2][5]；且其索引可替换以更新知识而无需重新训练[3][4]。",
+    "generation_time": 3.151861199999985,
+    "usage": {
+      "completion_tokens": 469,
+      "prompt_tokens": 1606,
+      "total_tokens": 2075,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 353,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1606
+    },
+    "results": [
+      {
+        "chunk_id": "2005.11401_2_1",
+        "doc_id": "2005.11401",
+        "page": 2,
+        "rerank_score": 6.886829376220703
+      },
+      {
+        "chunk_id": "2005.11401_6_3",
+        "doc_id": "2005.11401",
+        "page": 6,
+        "rerank_score": 6.628891468048096
+      },
+      {
+        "chunk_id": "2005.11401_2_2",
+        "doc_id": "2005.11401",
+        "page": 2,
+        "rerank_score": 5.754270076751709
+      },
+      {
+        "chunk_id": "2005.11401_9_2",
+        "doc_id": "2005.11401",
+        "page": 9,
+        "rerank_score": 5.317892551422119
+      },
+      {
+        "chunk_id": "2005.11401_6_2",
+        "doc_id": "2005.11401",
+        "page": 6,
+        "rerank_score": 3.6309609413146973
+      }
+    ]
+  },
+  {
+    "question_id": "Q007",
+    "query": "How does DPR encode questions and passages?",
+    "answer": "DPR使用两个独立的BERT网络（base、uncased）分别编码问题和段落，并取[CLS] token的表示作为输出，维度d=768[1]。段落编码器 \\(E_P(\\cdot)\\) 将每个文本段落映射为d维向量，并为全部段落建立索引[2]；运行时问题编码器 \\(E_Q(\\cdot)\\) 将输入问题映射为d维向量，检索与问题向量最接近的k个段落[1]。问题与段落的相似度定义为二者向量的点积：\\(\\mathrm{sim}(q,p)=E_Q(q)^\\top E_P(p)\\)[1]。文献[3]同样说明，DPR中问题和段落由两个BERT网络表示为稠密向量，排序函数为点积，并使用FAISS进行近似最近邻检索。",
+    "generation_time": 3.079409799998757,
+    "usage": {
+      "completion_tokens": 445,
+      "prompt_tokens": 1884,
+      "total_tokens": 2329,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 275,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1884
+    },
+    "results": [
+      {
+        "chunk_id": "2004.04906_3_0",
+        "doc_id": "2004.04906",
+        "page": 3,
+        "rerank_score": 6.5090131759643555
+      },
+      {
+        "chunk_id": "2004.04906_2_3",
+        "doc_id": "2004.04906",
+        "page": 2,
+        "rerank_score": 6.133684158325195
+      },
+      {
+        "chunk_id": "2007.01282_3_1",
+        "doc_id": "2007.01282",
+        "page": 3,
+        "rerank_score": 5.205817222595215
+      },
+      {
+        "chunk_id": "2004.04906_5_1",
+        "doc_id": "2004.04906",
+        "page": 5,
+        "rerank_score": 5.19857931137085
+      },
+      {
+        "chunk_id": "2004.04906_12_2",
+        "doc_id": "2004.04906",
+        "page": 12,
+        "rerank_score": 4.565530776977539
+      }
+    ]
+  },
+  {
+    "question_id": "Q008",
+    "query": "How does RAG combine retrieval and generation?",
+    "answer": "RAG将检索与生成组合为端到端概率模型：检索器（DPR）依据输入检索并返回潜在文档，生成器（预训练seq2seq模型BART）再以这些潜在文档和输入为条件生成输出；两者联合学习，并通过top-K近似对潜在文档做边缘化，可按整个输出或逐token选择文档[2]。其参数记忆是预训练生成模型，非参数记忆是Wikipedia稠密向量索引，由预训练神经检索器访问[2]。文献还指出RAG是混合生成模型，可访问参数与非参数记忆，且检索索引可热替换而无需重训练[1]。RAG系统由检索模块和基于LLM的生成模块组成，为LLM提供参考文本数据库知识以降低幻觉[3]。",
+    "generation_time": 2.8642213999992236,
+    "usage": {
+      "completion_tokens": 400,
+      "prompt_tokens": 1759,
+      "total_tokens": 2159,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 233,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1759
+    },
+    "results": [
+      {
+        "chunk_id": "2005.11401_9_2",
+        "doc_id": "2005.11401",
+        "page": 9,
+        "rerank_score": 4.880633354187012
+      },
+      {
+        "chunk_id": "2005.11401_2_1",
+        "doc_id": "2005.11401",
+        "page": 2,
+        "rerank_score": 4.391120910644531
+      },
+      {
+        "chunk_id": "2309.15217_1_0",
+        "doc_id": "2309.15217",
+        "page": 1,
+        "rerank_score": 3.722248077392578
+      },
+      {
+        "chunk_id": "2310.11511_1_2",
+        "doc_id": "2310.11511",
+        "page": 1,
+        "rerank_score": 3.630573272705078
+      },
+      {
+        "chunk_id": "2005.11401_7_2",
+        "doc_id": "2005.11401",
+        "page": 7,
+        "rerank_score": 3.288862705230713
+      }
+    ]
+  },
+  {
+    "question_id": "Q009",
+    "query": "How does Fusion-in-Decoder process multiple passages?",
+    "answer": "Fusion-in-Decoder 在编码器中独立处理每个“问题+段落”，得到各段落的表示；随后解码器对所有检索段落表示的拼接进行注意力，即仅在解码器中联合融合证据[1][2]。这种“编码器独立、解码器联合”的方式，使模型能扩展到大量上下文，计算时间随段落数线性增长而非二次增长[1]；同时，解码器联合处理段落有助于更好地聚合来自多个段落的证据[1]。文献还指出，随着检索段落数量增加，性能显著提升[2]。",
+    "generation_time": 1.998163199999908,
+    "usage": {
+      "completion_tokens": 227,
+      "prompt_tokens": 1940,
+      "total_tokens": 2167,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 113,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1940
+    },
+    "results": [
+      {
+        "chunk_id": "2007.01282_3_2",
+        "doc_id": "2007.01282",
+        "page": 3,
+        "rerank_score": 5.8366289138793945
+      },
+      {
+        "chunk_id": "2007.01282_2_0",
+        "doc_id": "2007.01282",
+        "page": 2,
+        "rerank_score": 4.957326889038086
+      },
+      {
+        "chunk_id": "2007.01282_4_2",
+        "doc_id": "2007.01282",
+        "page": 4,
+        "rerank_score": 4.123211860656738
+      },
+      {
+        "chunk_id": "2007.01282_4_0",
+        "doc_id": "2007.01282",
+        "page": 4,
+        "rerank_score": 0.4503159821033478
+      },
+      {
+        "chunk_id": "2007.01282_3_0",
+        "doc_id": "2007.01282",
+        "page": 3,
+        "rerank_score": -1.5641191005706787
+      }
+    ]
+  },
+  {
+    "question_id": "Q010",
+    "query": "How does RAGAS evaluate answer faithfulness?",
+    "answer": "RAGAS将“忠实度”定义为：答案应扎根于给定上下文，答案中的声明应能从上下文推断；无法由上下文推出的声明应被惩罚[4]。它通过提示LLM进行无参考的自动评估[4]。在WikiEval成对比较中，RAGAS的忠实度判断与人类标注一致率为0.95[3]。但文献未完整披露RAGAS内部忠实度计算步骤（如声明分解与验证），因此无法进一步说明具体算法；第5页的0—10打分提示属于GPT Score基线，并非RAGAS方法[1]。",
+    "generation_time": 4.513252300001113,
+    "usage": {
+      "completion_tokens": 585,
+      "prompt_tokens": 1882,
+      "total_tokens": 2467,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 458,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1882
+    },
+    "results": [
+      {
+        "chunk_id": "2309.15217_5_1",
+        "doc_id": "2309.15217",
+        "page": 5,
+        "rerank_score": 6.475122928619385
+      },
+      {
+        "chunk_id": "2309.15217_5_2",
+        "doc_id": "2309.15217",
+        "page": 5,
+        "rerank_score": 6.02481746673584
+      },
+      {
+        "chunk_id": "2309.15217_5_0",
+        "doc_id": "2309.15217",
+        "page": 5,
+        "rerank_score": 5.886356830596924
+      },
+      {
+        "chunk_id": "2309.15217_3_0",
+        "doc_id": "2309.15217",
+        "page": 3,
+        "rerank_score": 4.182016849517822
+      },
+      {
+        "chunk_id": "2309.15217_2_0",
+        "doc_id": "2309.15217",
+        "page": 2,
+        "rerank_score": 3.9976699352264404
+      }
+    ]
+  },
+  {
+    "question_id": "Q011",
+    "query": "How does Self-RAG decide when to retrieve evidence?",
+    "answer": "Self-RAG通过生成“Retrieve”反思标记来决定何时检索：给定输入及此前生成内容，由生成模型预测是否需要检索[1][3]。该标记有三类：Yes表示需要事实依据、应检索；No表示无需检索或检索不会增强生成；continue表示可继续使用此前已检索的证据[3]。推理算法中，若预测为Yes，则调用检索器获取相关段落；若为No，则直接生成[1]。此外，框架支持阈值控制：若“Retrieve=Yes”在所有Retrieve输出词上的归一化概率超过设定阈值，就触发检索[4]。因此，它是动态、按需决定，而非固定检索[2][4]。",
+    "generation_time": 2.52534150000065,
+    "usage": {
+      "completion_tokens": 277,
+      "prompt_tokens": 2071,
+      "total_tokens": 2348,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 130,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2071
+    },
+    "results": [
+      {
+        "chunk_id": "2310.11511_4_0",
+        "doc_id": "2310.11511",
+        "page": 4,
+        "rerank_score": 4.233049392700195
+      },
+      {
+        "chunk_id": "2310.11511_2_1",
+        "doc_id": "2310.11511",
+        "page": 2,
+        "rerank_score": 4.196883678436279
+      },
+      {
+        "chunk_id": "2310.11511_17_0",
+        "doc_id": "2310.11511",
+        "page": 17,
+        "rerank_score": 3.565938949584961
+      },
+      {
+        "chunk_id": "2310.11511_6_0",
+        "doc_id": "2310.11511",
+        "page": 6,
+        "rerank_score": 2.7945127487182617
+      },
+      {
+        "chunk_id": "2310.11511_3_2",
+        "doc_id": "2310.11511",
+        "page": 3,
+        "rerank_score": 2.7619335651397705
+      }
+    ]
+  },
+  {
+    "question_id": "Q012",
+    "query": "How does Self-RAG use reflection tokens?",
+    "answer": "SELF-RAG将反射token分为检索token和批评token：前者判断是否需要检索，并按需调用检索器[4]；后者在生成每个片段后评估输出的相关性、支持性或完整性，作为生成输出的一部分[1][3]。训练时，反射token由critic模型离线插入语料，并统一为扩展词表上的下一token预测[3]。推理时，反射token预测可定义硬/软约束，支持可定制解码；并通过段级beam search，以反射token概率的加权线性和作为片段分数，从而调整检索频率并适应用户偏好[2]。因此，反射token用于按需检索、自评生成质量和可控生成[1][2]。",
+    "generation_time": 3.220012699999643,
+    "usage": {
+      "completion_tokens": 411,
+      "prompt_tokens": 1882,
+      "total_tokens": 2293,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 264,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1882
+    },
+    "results": [
+      {
+        "chunk_id": "2310.11511_3_2",
+        "doc_id": "2310.11511",
+        "page": 3,
+        "rerank_score": 7.552894592285156
+      },
+      {
+        "chunk_id": "2310.11511_2_2",
+        "doc_id": "2310.11511",
+        "page": 2,
+        "rerank_score": 7.107824325561523
+      },
+      {
+        "chunk_id": "2310.11511_2_1",
+        "doc_id": "2310.11511",
+        "page": 2,
+        "rerank_score": 6.623867988586426
+      },
+      {
+        "chunk_id": "2310.11511_1_2",
+        "doc_id": "2310.11511",
+        "page": 1,
+        "rerank_score": 6.263421058654785
+      },
+      {
+        "chunk_id": "2310.11511_3_1",
+        "doc_id": "2310.11511",
+        "page": 3,
+        "rerank_score": 6.100489616394043
+      }
+    ]
+  },
+  {
+    "question_id": "Q013",
+    "query": "How does DPR perform compared with BM25 on open-domain QA?",
+    "answer": "在开放域问答中，现有文献表明DPR总体优于BM25[1][3]。具体而言：除SQuAD外，DPR检索到的段落更可能抽取出正确答案[2]；检索Top-k准确率在除SQuAD外所有数据集上DPR均更好，且k较小时差距明显，如Natural Questions的Top-20为78.4% vs. 59.1%[5]。定性上，BM25对高选择性关键词敏感，但难以捕捉词汇变化或语义关系；DPR更擅长语义表示，但可能对罕见显著短语表示能力不足[1][3]。效率上，DPR处理995.0问题/秒（每问题返回Top 100段落），BM25/Lucene为23.7问题/秒/CPU线程，但DPR稠密向量索引构建成本更高[1]。",
+    "generation_time": 3.2269237999989855,
+    "usage": {
+      "completion_tokens": 509,
+      "prompt_tokens": 2054,
+      "total_tokens": 2563,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 236,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null,
+        "safety_tokens": 90
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2054
+    },
+    "results": [
+      {
+        "chunk_id": "2004.04906_7_0",
+        "doc_id": "2004.04906",
+        "page": 7,
+        "rerank_score": 7.152905464172363
+      },
+      {
+        "chunk_id": "2004.04906_8_1",
+        "doc_id": "2004.04906",
+        "page": 8,
+        "rerank_score": 4.816317081451416
+      },
+      {
+        "chunk_id": "2004.04906_12_1",
+        "doc_id": "2004.04906",
+        "page": 12,
+        "rerank_score": 4.365536212921143
+      },
+      {
+        "chunk_id": "2004.04906_2_1",
+        "doc_id": "2004.04906",
+        "page": 2,
+        "rerank_score": 4.28277587890625
+      },
+      {
+        "chunk_id": "2004.04906_5_2",
+        "doc_id": "2004.04906",
+        "page": 5,
+        "rerank_score": 4.043356895446777
+      }
+    ]
+  },
+  {
+    "question_id": "Q014",
+    "query": "What experimental improvements does RAG achieve on knowledge-intensive tasks?",
+    "answer": "实验改进包括：RAG在开放域问答NQ、WebQuestions、CuratedTrec上达到当时最优，在TriviaQA上显著优于专用预训练方法；无约束生成优于抽取式方法[2][5]。在MS-MARCO和Jeopardy生成中，输出比BART基线更事实、具体、多样；FEVER事实验证距强检索监督的最优流水线4.3%以内；非参数记忆可替换以更新知识[2][5]。SELF-RAG在开放域QA、推理和事实核查上优于ChatGPT及检索增强Llama2-chat，长文本生成的事实性与引用准确率显著提升；在六项任务上显著优于更大预训练/指令微调LLM及主流RAG方法，并具更高引用准确率[1][3]。",
+    "generation_time": 2.8791803999993135,
+    "usage": {
+      "completion_tokens": 429,
+      "prompt_tokens": 2001,
+      "total_tokens": 2430,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 253,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2001
+    },
+    "results": [
+      {
+        "chunk_id": "2310.11511_1_1",
+        "doc_id": "2310.11511",
+        "page": 1,
+        "rerank_score": 3.621792793273926
+      },
+      {
+        "chunk_id": "2005.11401_2_2",
+        "doc_id": "2005.11401",
+        "page": 2,
+        "rerank_score": 3.3713088035583496
+      },
+      {
+        "chunk_id": "2310.11511_2_2",
+        "doc_id": "2310.11511",
+        "page": 2,
+        "rerank_score": 3.301962375640869
+      },
+      {
+        "chunk_id": "2005.11401_4_2",
+        "doc_id": "2005.11401",
+        "page": 4,
+        "rerank_score": 3.1540915966033936
+      },
+      {
+        "chunk_id": "2005.11401_1_0",
+        "doc_id": "2005.11401",
+        "page": 1,
+        "rerank_score": 2.9099621772766113
+      }
+    ]
+  },
+  {
+    "question_id": "Q015",
+    "query": "How does the number of retrieved passages affect Fusion-in-Decoder performance?",
+    "answer": "随检索段落数增加，Fusion-in-Decoder 的性能提升：作者指出当检索段落数增加时性能显著改善[3]；从10段增至100段，TriviaQA 提升约6%，NaturalQuestions 提升约3.5%[5]。这表明生成式模型能较好融合多段证据，而多数抽取式模型约在10–20段达到峰值[5]。但训练段落数也影响效果：减少训练段落数会降低准确率；先用较少段落训练、再用100段微调可缩小差距[5]。",
+    "generation_time": 3.3132458999989467,
+    "usage": {
+      "completion_tokens": 370,
+      "prompt_tokens": 1928,
+      "total_tokens": 2298,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 252,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1928
+    },
+    "results": [
+      {
+        "chunk_id": "2007.01282_4_0",
+        "doc_id": "2007.01282",
+        "page": 4,
+        "rerank_score": 4.7163825035095215
+      },
+      {
+        "chunk_id": "2007.01282_3_2",
+        "doc_id": "2007.01282",
+        "page": 3,
+        "rerank_score": 4.308931350708008
+      },
+      {
+        "chunk_id": "2007.01282_2_0",
+        "doc_id": "2007.01282",
+        "page": 2,
+        "rerank_score": 3.955294609069824
+      },
+      {
+        "chunk_id": "2007.01282_4_2",
+        "doc_id": "2007.01282",
+        "page": 4,
+        "rerank_score": 3.2748818397521973
+      },
+      {
+        "chunk_id": "2007.01282_5_0",
+        "doc_id": "2007.01282",
+        "page": 5,
+        "rerank_score": -0.6099801659584045
+      }
+    ]
+  },
+  {
+    "question_id": "Q016",
+    "query": "How well do RAGAS metrics agree with human judgments?",
+    "answer": "在 WikiEval 的成对比较中，RAGAS 指标与人类标注的一致率（accuracy）为：faithfulness 0.95、answer relevance 0.78、context relevance 0.70[1]。文献指出 RAGAS 预测与人类预测总体紧密一致，尤其 faithfulness 和 answer relevance[3]，且比 GPT Score、GPT Ranking 更接近人类判断[5]。其中 answer relevance 一致率较低，主要因候选答案差异常很细微；context relevance 是最难评估的维度[5]。因此，RAGAS 与人类判断一致性较高，但不同维度存在差异。",
+    "generation_time": 2.609308400000373,
+    "usage": {
+      "completion_tokens": 339,
+      "prompt_tokens": 1845,
+      "total_tokens": 2184,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 205,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1845
+    },
+    "results": [
+      {
+        "chunk_id": "2309.15217_5_0",
+        "doc_id": "2309.15217",
+        "page": 5,
+        "rerank_score": 4.264984130859375
+      },
+      {
+        "chunk_id": "2005.11401_5_1",
+        "doc_id": "2005.11401",
+        "page": 5,
+        "rerank_score": 1.7590402364730835
+      },
+      {
+        "chunk_id": "2309.15217_5_2",
+        "doc_id": "2309.15217",
+        "page": 5,
+        "rerank_score": 1.0174640417099
+      },
+      {
+        "chunk_id": "2310.11511_10_2",
+        "doc_id": "2310.11511",
+        "page": 10,
+        "rerank_score": 0.37415918707847595
+      },
+      {
+        "chunk_id": "2309.15217_5_1",
+        "doc_id": "2309.15217",
+        "page": 5,
+        "rerank_score": 0.23681952059268951
+      }
+    ]
+  },
+  {
+    "question_id": "Q017",
+    "query": "How does Self-RAG perform on long-form generation tasks?",
+    "answer": "现有文献表明，Self-RAG在长文本生成任务中能显著提升事实性与引用准确性：相对于ChatGPT和检索增强的Llama2-chat，其事实性和引用准确性有显著增益[1]。在包括推理和长文本生成在内的六个任务上，Self-RAG显著优于参数更多的预训练/指令微调LLM及广泛采用的RAG方法，并具有更高的引用准确性[2]。此外，其推理时可定制解码，能够平衡引用精度与完整性之间的权衡[2]。文献未提供长文本生成任务的具体数值结果。",
+    "generation_time": 2.3659060999998474,
+    "usage": {
+      "completion_tokens": 293,
+      "prompt_tokens": 1912,
+      "total_tokens": 2205,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 175,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1912
+    },
+    "results": [
+      {
+        "chunk_id": "2310.11511_1_1",
+        "doc_id": "2310.11511",
+        "page": 1,
+        "rerank_score": 5.566007137298584
+      },
+      {
+        "chunk_id": "2310.11511_2_2",
+        "doc_id": "2310.11511",
+        "page": 2,
+        "rerank_score": 5.17338752746582
+      },
+      {
+        "chunk_id": "2310.11511_1_2",
+        "doc_id": "2310.11511",
+        "page": 1,
+        "rerank_score": 4.396481513977051
+      },
+      {
+        "chunk_id": "2310.11511_2_1",
+        "doc_id": "2310.11511",
+        "page": 2,
+        "rerank_score": 3.9920873641967773
+      },
+      {
+        "chunk_id": "2310.11511_3_2",
+        "doc_id": "2310.11511",
+        "page": 3,
+        "rerank_score": 3.5657248497009277
+      }
+    ]
+  },
+  {
+    "question_id": "Q018",
+    "query": "What improvements does Self-RAG achieve in citation precision?",
+    "answer": "Self-RAG 在引用精确率（citation precision）上的改进包括：在 ASQA 上，其引用精确率和召回率显著高于除 ChatGPT 外的所有模型，并且在引用精确率上甚至超过 ChatGPT；该指标衡量模型生成的声明是否完全由所引证据支持[1]。总体而言，Self-RAG 相对先进 LLM 和检索增强模型显著提升了引用准确性[2][3]。此外，提高推理时 ISSUP 权重可对引用精确率产生正向影响[5]；增加训练数据量在 ASQA 引用精确率上通常也呈上升趋势[4]。",
+    "generation_time": 2.7587710000007064,
+    "usage": {
+      "completion_tokens": 353,
+      "prompt_tokens": 1863,
+      "total_tokens": 2216,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 224,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1863
+    },
+    "results": [
+      {
+        "chunk_id": "2310.11511_8_3",
+        "doc_id": "2310.11511",
+        "page": 8,
+        "rerank_score": 4.972867965698242
+      },
+      {
+        "chunk_id": "2310.11511_1_1",
+        "doc_id": "2310.11511",
+        "page": 1,
+        "rerank_score": 4.565071105957031
+      },
+      {
+        "chunk_id": "2310.11511_2_2",
+        "doc_id": "2310.11511",
+        "page": 2,
+        "rerank_score": 4.482175827026367
+      },
+      {
+        "chunk_id": "2310.11511_10_1",
+        "doc_id": "2310.11511",
+        "page": 10,
+        "rerank_score": 3.5288376808166504
+      },
+      {
+        "chunk_id": "2310.11511_9_2",
+        "doc_id": "2310.11511",
+        "page": 9,
+        "rerank_score": 2.582930088043213
+      }
+    ]
+  },
+  {
+    "question_id": "Q019",
+    "query": "How do DPR and RAG differ in their main objectives?",
+    "answer": "DPR的主要目标是：将大量文本段落编码并索引到低维连续空间，以便在运行时高效检索与输入问题最相关的 top-k 段落，供下游 reader 使用[3]。RAG则将检索与生成结合，面向开放域问答生成答案；它强调生成灵活性，并可由检索到的多个文档内容支持答案生成，而不必依赖重排序器或抽取式 reader[1][2]。RAG的检索组件基于DPR[1]。因此，DPR侧重“高效段落检索”，RAG侧重“检索增强的答案生成”。",
+    "generation_time": 2.9349996999990253,
+    "usage": {
+      "completion_tokens": 368,
+      "prompt_tokens": 1914,
+      "total_tokens": 2282,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 249,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1914
+    },
+    "results": [
+      {
+        "chunk_id": "2005.11401_3_1",
+        "doc_id": "2005.11401",
+        "page": 3,
+        "rerank_score": -0.4781690835952759
+      },
+      {
+        "chunk_id": "2005.11401_5_2",
+        "doc_id": "2005.11401",
+        "page": 5,
+        "rerank_score": -0.9270133376121521
+      },
+      {
+        "chunk_id": "2004.04906_2_3",
+        "doc_id": "2004.04906",
+        "page": 2,
+        "rerank_score": -1.8518688678741455
+      },
+      {
+        "chunk_id": "2004.04906_12_1",
+        "doc_id": "2004.04906",
+        "page": 12,
+        "rerank_score": -2.2687439918518066
+      },
+      {
+        "chunk_id": "2004.04906_7_0",
+        "doc_id": "2004.04906",
+        "page": 7,
+        "rerank_score": -3.086090564727783
+      }
+    ]
+  },
+  {
+    "question_id": "Q020",
+    "query": "How does Self-RAG differ from conventional RAG?",
+    "answer": "Self-RAG 与传统 RAG 的主要区别在于：\n\n1. **按需检索**：传统 RAG 通常固定检索若干文档而不判断必要性；Self-RAG 先判断是否需要检索，若需要才调用检索器[5][3]。\n\n2. **自反思与自我评估**：Self-RAG 生成反思 token，对检索相关性、输出支持度和完整性等进行自评，并用 critique token 选择更佳输出[5][4][1]。\n\n3. **细粒度筛选而非盲目使用检索结果**：传统 RAG 常直接使用 top passages；Self-RAG 会评估段落相关性并基于多准则选择生成，而非仅依赖相关性分数或全部使用检索结果[2][4]。\n\n4. **可验证性**：Self-RAG 为生成片段提供引用及“是否受段落支持”的自评，便于事实核验[3]。",
+    "generation_time": 2.5590393999991647,
+    "usage": {
+      "completion_tokens": 324,
+      "prompt_tokens": 1834,
+      "total_tokens": 2158,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 138,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1834
+    },
+    "results": [
+      {
+        "chunk_id": "2310.11511_10_2",
+        "doc_id": "2310.11511",
+        "page": 10,
+        "rerank_score": 2.864560127258301
+      },
+      {
+        "chunk_id": "2310.11511_9_2",
+        "doc_id": "2310.11511",
+        "page": 9,
+        "rerank_score": 2.5841448307037354
+      },
+      {
+        "chunk_id": "2310.11511_2_1",
+        "doc_id": "2310.11511",
+        "page": 2,
+        "rerank_score": 2.1788759231567383
+      },
+      {
+        "chunk_id": "2310.11511_3_2",
+        "doc_id": "2310.11511",
+        "page": 3,
+        "rerank_score": 1.957764744758606
+      },
+      {
+        "chunk_id": "2310.11511_1_2",
+        "doc_id": "2310.11511",
+        "page": 1,
+        "rerank_score": 1.1946607828140259
+      }
+    ]
+  },
+  {
+    "question_id": "Q021",
+    "query": "How do RAG and Fusion-in-Decoder integrate retrieved passages differently?",
+    "answer": "现有文献仅明确描述 Fusion-in-Decoder（FiD）的整合方式：编码器独立处理每个检索段落，解码器对所有段落表示拼接后做注意力，即“证据融合仅在解码器中进行”[1]；这种“编码器独立、解码器联合”的方式不同于 Lewis et al.（2020）的 RAG[1]。但所提供文献未具体说明 RAG 如何整合检索段落，因此无法依据现有文献完整回答二者整合方式的差异。现有文献证据不足，无法回答 RAG 的具体整合机制。",
+    "generation_time": 2.6215833999995084,
+    "usage": {
+      "completion_tokens": 332,
+      "prompt_tokens": 1880,
+      "total_tokens": 2212,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 218,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1880
+    },
+    "results": [
+      {
+        "chunk_id": "2007.01282_3_2",
+        "doc_id": "2007.01282",
+        "page": 3,
+        "rerank_score": 4.036635875701904
+      },
+      {
+        "chunk_id": "2007.01282_2_0",
+        "doc_id": "2007.01282",
+        "page": 2,
+        "rerank_score": 2.4311211109161377
+      },
+      {
+        "chunk_id": "2310.11511_2_1",
+        "doc_id": "2310.11511",
+        "page": 2,
+        "rerank_score": 1.0021246671676636
+      },
+      {
+        "chunk_id": "2007.01282_4_2",
+        "doc_id": "2007.01282",
+        "page": 4,
+        "rerank_score": 0.797675371170044
+      },
+      {
+        "chunk_id": "2007.01282_4_0",
+        "doc_id": "2007.01282",
+        "page": 4,
+        "rerank_score": 0.4466615319252014
+      }
+    ]
+  },
+  {
+    "question_id": "Q022",
+    "query": "How do RAGAS and Self-RAG address factual accuracy differently?",
+    "answer": "现有文献证据不足，无法回答该问题。提供的文献未涉及 RAGAS，因而无法比较二者在事实准确性上的不同处理。仅就 Self-RAG 而言，文献称其通过按需检索与自反思提升事实准确性和引用准确性[1][3]；其生成检索与批判 token，评估检索必要性、证据相关性及输出是否受证据支持[3][5]，并较其他模型更少生成未包含于所提供证据的答案[4]。但这些不能用于推断 RAGAS 的做法。",
+    "generation_time": 2.5165849000004528,
+    "usage": {
+      "completion_tokens": 327,
+      "prompt_tokens": 1935,
+      "total_tokens": 2262,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 215,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1935
+    },
+    "results": [
+      {
+        "chunk_id": "2310.11511_1_1",
+        "doc_id": "2310.11511",
+        "page": 1,
+        "rerank_score": 4.304637908935547
+      },
+      {
+        "chunk_id": "2310.11511_2_1",
+        "doc_id": "2310.11511",
+        "page": 2,
+        "rerank_score": 3.78867769241333
+      },
+      {
+        "chunk_id": "2310.11511_1_2",
+        "doc_id": "2310.11511",
+        "page": 1,
+        "rerank_score": 3.6527252197265625
+      },
+      {
+        "chunk_id": "2310.11511_20_2",
+        "doc_id": "2310.11511",
+        "page": 20,
+        "rerank_score": 2.1220579147338867
+      },
+      {
+        "chunk_id": "2310.11511_17_0",
+        "doc_id": "2310.11511",
+        "page": 17,
+        "rerank_score": 1.7655668258666992
+      }
+    ]
+  },
+  {
+    "question_id": "Q023",
+    "query": "What roles do dense retrieval and generative readers play in open-domain QA?",
+    "answer": "文献表明，开放域QA常采用两阶段框架：检索器先选出少量可能含答案的候选上下文，机器读者再检查这些上下文并抽取答案[4][5]。稠密检索的作用是以稠密表示高效检索相关段落；其优势在于可匹配语义相关但无精确词项重合的文本，与稀疏检索互补[3][5]。DPR仅用少量问题—段落学习双编码器，在top-20段落检索准确率上较Lucene-BM25绝对提升9%–19%，并帮助端到端QA系统取得多个基准的最新结果[2]。但文献未讨论“生成式读者”的作用；现有证据不足，无法回答该部分。",
+    "generation_time": 2.783668399999442,
+    "usage": {
+      "completion_tokens": 331,
+      "prompt_tokens": 2019,
+      "total_tokens": 2350,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 184,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2019
+    },
+    "results": [
+      {
+        "chunk_id": "2004.04906_9_1",
+        "doc_id": "2004.04906",
+        "page": 9,
+        "rerank_score": 4.176657676696777
+      },
+      {
+        "chunk_id": "2004.04906_1_0",
+        "doc_id": "2004.04906",
+        "page": 1,
+        "rerank_score": 4.048251628875732
+      },
+      {
+        "chunk_id": "2004.04906_9_0",
+        "doc_id": "2004.04906",
+        "page": 9,
+        "rerank_score": 2.443551540374756
+      },
+      {
+        "chunk_id": "2004.04906_2_2",
+        "doc_id": "2004.04906",
+        "page": 2,
+        "rerank_score": 2.0472164154052734
+      },
+      {
+        "chunk_id": "2004.04906_1_1",
+        "doc_id": "2004.04906",
+        "page": 1,
+        "rerank_score": 1.8480613231658936
+      }
+    ]
+  },
+  {
+    "question_id": "Q024",
+    "query": "What is the difference between RAG-Sequence and RAG-Token?",
+    "answer": "RAG-Sequence 对每个目标 token 使用**同一篇**检索文档，即把检索文档视为单一潜变量，先对文档边缘化再生成完整序列[1]。RAG-Token 则可为**每个目标 token 抽取不同文档**并分别边缘化，因而可从多篇文档中选择内容[1][2]。形式上，RAG-Sequence 是“对文档求和后连乘各 token 概率”，RAG-Token 是“每个 token 内对文档求和再连乘”[1][2]。当目标序列长度为1（如序列分类）时，两者等价[2]。此外，文献指出 RAG-Sequence 的生成多样性高于 RAG-Token[3]。",
+    "generation_time": 2.4118766999999934,
+    "usage": {
+      "completion_tokens": 296,
+      "prompt_tokens": 2091,
+      "total_tokens": 2387,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 144,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2091
+    },
+    "results": [
+      {
+        "chunk_id": "2005.11401_3_0",
+        "doc_id": "2005.11401",
+        "page": 3,
+        "rerank_score": 3.6462771892547607
+      },
+      {
+        "chunk_id": "2005.11401_3_1",
+        "doc_id": "2005.11401",
+        "page": 3,
+        "rerank_score": 3.6255686283111572
+      },
+      {
+        "chunk_id": "2005.11401_7_2",
+        "doc_id": "2005.11401",
+        "page": 7,
+        "rerank_score": 3.364137649536133
+      },
+      {
+        "chunk_id": "2005.11401_8_1",
+        "doc_id": "2005.11401",
+        "page": 8,
+        "rerank_score": 2.362217903137207
+      },
+      {
+        "chunk_id": "2005.11401_17_0",
+        "doc_id": "2005.11401",
+        "page": 17,
+        "rerank_score": 1.752917766571045
+      }
+    ]
+  },
+  {
+    "question_id": "Q025",
+    "query": "How are in-batch negatives used in DPR training?",
+    "answer": "在 DPR 训练中，in-batch negatives 是复用同一批次中已有的负例段落，而不是新建负例；这样可产生更多问答对、增加训练样本，且内存高效[1][3]。随着 batch size 增大，准确率持续提升[1]。还可加入高 BM25 分数但不含答案的“hard”负例，作为同一批次所有问题的负例[1]；DPR 主实验采用 in-batch negative 设置，batch size 为 128，并为每个问题额外加入 1 个 BM25 负例[4][5]。实验发现加入 1 个 BM25 负例显著提升，加入 2 个不再进一步提升[1][2]。",
+    "generation_time": 2.5847611999997753,
+    "usage": {
+      "completion_tokens": 302,
+      "prompt_tokens": 2141,
+      "total_tokens": 2443,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 148,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2141
+    },
+    "results": [
+      {
+        "chunk_id": "2004.04906_6_1",
+        "doc_id": "2004.04906",
+        "page": 6,
+        "rerank_score": 5.93804931640625
+      },
+      {
+        "chunk_id": "2004.04906_6_2",
+        "doc_id": "2004.04906",
+        "page": 6,
+        "rerank_score": 4.848359107971191
+      },
+      {
+        "chunk_id": "2004.04906_4_0",
+        "doc_id": "2004.04906",
+        "page": 4,
+        "rerank_score": 4.528749465942383
+      },
+      {
+        "chunk_id": "2004.04906_5_0",
+        "doc_id": "2004.04906",
+        "page": 5,
+        "rerank_score": 3.2144546508789062
+      },
+      {
+        "chunk_id": "2004.04906_5_1",
+        "doc_id": "2004.04906",
+        "page": 5,
+        "rerank_score": 3.014716625213623
+      }
+    ]
+  },
+  {
+    "question_id": "Q026",
+    "query": "What are the main evaluation dimensions proposed by RAGAS?",
+    "answer": "RAGAS 提出的主要评价维度有三个[1]：\n\n1. **忠实性（faithfulness）**：答案是否以检索到的上下文为依据[1]；\n2. **答案相关性（answer relevance）**：答案是否针对并回应问题[1]；\n3. **上下文相关性（context relevance）**：检索到的上下文是否足够聚焦[1]。\n\n文献指出，RAGAS 是这三个质量维度的实现框架，可在无真实标注的情况下评估 RAG 系统[1]。",
+    "generation_time": 1.5879901000007521,
+    "usage": {
+      "completion_tokens": 201,
+      "prompt_tokens": 1853,
+      "total_tokens": 2054,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 96,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1853
+    },
+    "results": [
+      {
+        "chunk_id": "2309.15217_5_2",
+        "doc_id": "2309.15217",
+        "page": 5,
+        "rerank_score": 3.819380760192871
+      },
+      {
+        "chunk_id": "2309.15217_1_0",
+        "doc_id": "2309.15217",
+        "page": 1,
+        "rerank_score": 3.020982265472412
+      },
+      {
+        "chunk_id": "2309.15217_5_0",
+        "doc_id": "2309.15217",
+        "page": 5,
+        "rerank_score": 1.8514761924743652
+      },
+      {
+        "chunk_id": "2309.15217_5_1",
+        "doc_id": "2309.15217",
+        "page": 5,
+        "rerank_score": 0.05984312295913696
+      },
+      {
+        "chunk_id": "2309.15217_1_2",
+        "doc_id": "2309.15217",
+        "page": 1,
+        "rerank_score": -0.6808629035949707
+      }
+    ]
+  },
+  {
+    "question_id": "Q027",
+    "query": "What are the different types of reflection tokens in Self-RAG?",
+    "answer": "Self-RAG 的 reflection tokens 分为四类[2][4]：  \n1. **Retrieve**：取值为 yes/no/continue，决定是否需要检索或继续使用已检索证据[2][4]；  \n2. **ISREL**：取值为 relevant/irrelevant，判断检索段落是否与输入相关[2][4]；  \n3. **ISSUP**：取值为 fully supported/partially supported/no support，判断输出是否被证据支持[2][4]；  \n4. **ISUSE**：取值为 5、4、3、2、1，判断回答对输入是否有用[2][4]。  \n\n其中后三类属于 critique tokens，用于自评生成质量；Retrieve 用于决定检索需求[1][2]。",
+    "generation_time": 2.947894400000223,
+    "usage": {
+      "completion_tokens": 427,
+      "prompt_tokens": 1952,
+      "total_tokens": 2379,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 261,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1952
+    },
+    "results": [
+      {
+        "chunk_id": "2310.11511_3_2",
+        "doc_id": "2310.11511",
+        "page": 3,
+        "rerank_score": 5.88291597366333
+      },
+      {
+        "chunk_id": "2310.11511_4_0",
+        "doc_id": "2310.11511",
+        "page": 4,
+        "rerank_score": 5.785326957702637
+      },
+      {
+        "chunk_id": "2310.11511_1_2",
+        "doc_id": "2310.11511",
+        "page": 1,
+        "rerank_score": 5.30403470993042
+      },
+      {
+        "chunk_id": "2310.11511_17_0",
+        "doc_id": "2310.11511",
+        "page": 17,
+        "rerank_score": 5.086246967315674
+      },
+      {
+        "chunk_id": "2310.11511_2_2",
+        "doc_id": "2310.11511",
+        "page": 2,
+        "rerank_score": 4.317011833190918
+      }
+    ]
+  },
+  {
+    "question_id": "Q028",
+    "query": "What exact electricity cost was paid to train Self-RAG?",
+    "answer": "现有文献证据不足，无法回答该问题。提供的文献未给出训练 Self-RAG 所支付的确切电费或具体电力成本数据；仅定性提到其训练成本“远低于 RLHF”[1]，以及相较 PPO“显著降低训练成本”[2]，并称离线插入反思 token 可减少训练开销[4]。这些表述不包含可计算电费的具体数值。",
+    "generation_time": 1.7552195999996911,
+    "usage": {
+      "completion_tokens": 192,
+      "prompt_tokens": 1906,
+      "total_tokens": 2098,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 109,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1906
+    },
+    "results": [
+      {
+        "chunk_id": "2310.11511_3_1",
+        "doc_id": "2310.11511",
+        "page": 3,
+        "rerank_score": -3.676875591278076
+      },
+      {
+        "chunk_id": "2310.11511_6_0",
+        "doc_id": "2310.11511",
+        "page": 6,
+        "rerank_score": -3.8513169288635254
+      },
+      {
+        "chunk_id": "2310.11511_1_2",
+        "doc_id": "2310.11511",
+        "page": 1,
+        "rerank_score": -4.420925140380859
+      },
+      {
+        "chunk_id": "2310.11511_2_1",
+        "doc_id": "2310.11511",
+        "page": 2,
+        "rerank_score": -4.635837554931641
+      },
+      {
+        "chunk_id": "2310.11511_3_2",
+        "doc_id": "2310.11511",
+        "page": 3,
+        "rerank_score": -4.652665138244629
+      }
+    ]
+  },
+  {
+    "question_id": "Q029",
+    "query": "What was the exact purchase price of the hardware used to train DPR?",
+    "answer": "现有文献证据不足，无法回答该问题。提供的文献[1]-[5]未提及训练 DPR 所用硬件的购买价格，仅涉及模型训练设置、检索准确率及推理延迟等信息。",
+    "generation_time": 1.298087500001202,
+    "usage": {
+      "completion_tokens": 157,
+      "prompt_tokens": 1901,
+      "total_tokens": 2058,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 112,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 0,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1901
+    },
+    "results": [
+      {
+        "chunk_id": "2004.04906_8_1",
+        "doc_id": "2004.04906",
+        "page": 8,
+        "rerank_score": -3.877962350845337
+      },
+      {
+        "chunk_id": "2004.04906_8_2",
+        "doc_id": "2004.04906",
+        "page": 8,
+        "rerank_score": -4.064826965332031
+      },
+      {
+        "chunk_id": "2004.04906_5_2",
+        "doc_id": "2004.04906",
+        "page": 5,
+        "rerank_score": -4.367137432098389
+      },
+      {
+        "chunk_id": "2004.04906_6_3",
+        "doc_id": "2004.04906",
+        "page": 6,
+        "rerank_score": -4.431740760803223
+      },
+      {
+        "chunk_id": "2004.04906_5_0",
+        "doc_id": "2004.04906",
+        "page": 5,
+        "rerank_score": -4.48123025894165
+      }
+    ]
+  },
+  {
+    "question_id": "Q030",
+    "query": "What is the exact monthly maintenance cost of the original RAG system?",
+    "answer": "现有文献证据不足，无法回答该问题。提供的文献[1]-[5]均未提及原始RAG系统的月度维护成本，也未给出任何成本或费用数据。",
+    "generation_time": 1.0984109999990324,
+    "usage": {
+      "completion_tokens": 95,
+      "prompt_tokens": 2199,
+      "total_tokens": 2294,
+      "completion_tokens_details": {
+        "accepted_prediction_tokens": null,
+        "audio_tokens": null,
+        "reasoning_tokens": 57,
+        "rejected_prediction_tokens": null,
+        "text_tokens": null,
+        "safety_tokens": 0
+      },
+      "prompt_tokens_details": {
+        "audio_tokens": null,
+        "cache_write_tokens": null,
+        "cached_tokens": 2048,
+        "image_tokens": null,
+        "text_tokens": null
+      },
+      "prompt_cache_hit_tokens": 2048,
+      "prompt_cache_miss_tokens": 151
+    },
+    "results": [
+      {
+        "chunk_id": "2005.11401_8_1",
+        "doc_id": "2005.11401",
+        "page": 8,
+        "rerank_score": -7.391589164733887
+      },
+      {
+        "chunk_id": "2310.11511_10_1",
+        "doc_id": "2310.11511",
+        "page": 10,
+        "rerank_score": -9.257453918457031
+      },
+      {
+        "chunk_id": "2310.11511_3_2",
+        "doc_id": "2310.11511",
+        "page": 3,
+        "rerank_score": -9.495147705078125
+      },
+      {
+        "chunk_id": "2005.11401_8_0",
+        "doc_id": "2005.11401",
+        "page": 8,
+        "rerank_score": -9.512958526611328
+      },
+      {
+        "chunk_id": "2005.11401_5_2",
+        "doc_id": "2005.11401",
+        "page": 5,
+        "rerank_score": -9.550043106079102
+      }
+    ]
+  }
+]

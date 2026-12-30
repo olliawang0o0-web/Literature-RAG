@@ -1,0 +1,1172 @@
+[
+  {
+    "question_id": "Q001",
+    "query": "What is retrieval-augmented generation?",
+    "category": "基本概念",
+    "answerable": true,
+    "retrieval_time": 0.6416879999997036,
+    "results": [
+      {
+        "chunk_id": "2004.04906_10_4",
+        "doc_id": "2004.04906",
+        "page": 10,
+        "rerank_score": 6.643852710723877
+      },
+      {
+        "chunk_id": "2310.11511_1_2",
+        "doc_id": "2310.11511",
+        "page": 1,
+        "rerank_score": 6.272215843200684
+      },
+      {
+        "chunk_id": "2310.11511_12_3",
+        "doc_id": "2310.11511",
+        "page": 12,
+        "rerank_score": 5.82186222076416
+      },
+      {
+        "chunk_id": "2005.11401_1_0",
+        "doc_id": "2005.11401",
+        "page": 1,
+        "rerank_score": 5.618960857391357
+      },
+      {
+        "chunk_id": "2309.15217_1_0",
+        "doc_id": "2309.15217",
+        "page": 1,
+        "rerank_score": 4.866515159606934
+      }
+    ]
+  },
+  {
+    "question_id": "Q002",
+    "query": "What is dense passage retrieval?",
+    "category": "基本概念",
+    "answerable": true,
+    "retrieval_time": 0.5571211999995285,
+    "results": [
+      {
+        "chunk_id": "2004.04906_2_3",
+        "doc_id": "2004.04906",
+        "page": 2,
+        "rerank_score": 6.945205211639404
+      },
+      {
+        "chunk_id": "2004.04906_1_0",
+        "doc_id": "2004.04906",
+        "page": 1,
+        "rerank_score": 6.137201309204102
+      },
+      {
+        "chunk_id": "2004.04906_4_3",
+        "doc_id": "2004.04906",
+        "page": 4,
+        "rerank_score": 4.791003227233887
+      },
+      {
+        "chunk_id": "2004.04906_9_1",
+        "doc_id": "2004.04906",
+        "page": 9,
+        "rerank_score": 4.466985702514648
+      },
+      {
+        "chunk_id": "2004.04906_8_1",
+        "doc_id": "2004.04906",
+        "page": 8,
+        "rerank_score": 4.296358585357666
+      }
+    ]
+  },
+  {
+    "question_id": "Q003",
+    "query": "What is Fusion-in-Decoder?",
+    "category": "基本概念",
+    "answerable": true,
+    "retrieval_time": 0.5788842999991175,
+    "results": [
+      {
+        "chunk_id": "2007.01282_3_2",
+        "doc_id": "2007.01282",
+        "page": 3,
+        "rerank_score": 5.29297399520874
+      },
+      {
+        "chunk_id": "2007.01282_2_0",
+        "doc_id": "2007.01282",
+        "page": 2,
+        "rerank_score": 3.312562942504883
+      },
+      {
+        "chunk_id": "2007.01282_4_2",
+        "doc_id": "2007.01282",
+        "page": 4,
+        "rerank_score": 2.836827039718628
+      },
+      {
+        "chunk_id": "2007.01282_4_0",
+        "doc_id": "2007.01282",
+        "page": 4,
+        "rerank_score": 2.0650291442871094
+      },
+      {
+        "chunk_id": "2007.01282_4_1",
+        "doc_id": "2007.01282",
+        "page": 4,
+        "rerank_score": -0.9616081714630127
+      }
+    ]
+  },
+  {
+    "question_id": "Q004",
+    "query": "What is the main purpose of RAGAS?",
+    "category": "基本概念",
+    "answerable": true,
+    "retrieval_time": 0.5751995999999053,
+    "results": [
+      {
+        "chunk_id": "2309.15217_1_0",
+        "doc_id": "2309.15217",
+        "page": 1,
+        "rerank_score": 1.356907606124878
+      },
+      {
+        "chunk_id": "2309.15217_2_0",
+        "doc_id": "2309.15217",
+        "page": 2,
+        "rerank_score": 0.3449838161468506
+      },
+      {
+        "chunk_id": "2309.15217_5_2",
+        "doc_id": "2309.15217",
+        "page": 5,
+        "rerank_score": -0.7160018682479858
+      },
+      {
+        "chunk_id": "2005.11401_10_0",
+        "doc_id": "2005.11401",
+        "page": 10,
+        "rerank_score": -1.8716862201690674
+      },
+      {
+        "chunk_id": "2309.15217_1_2",
+        "doc_id": "2309.15217",
+        "page": 1,
+        "rerank_score": -2.8709354400634766
+      }
+    ]
+  },
+  {
+    "question_id": "Q005",
+    "query": "What is Self-RAG?",
+    "category": "基本概念",
+    "answerable": true,
+    "retrieval_time": 0.5982682000003479,
+    "results": [
+      {
+        "chunk_id": "2310.11511_1_0",
+        "doc_id": "2310.11511",
+        "page": 1,
+        "rerank_score": 5.897585391998291
+      },
+      {
+        "chunk_id": "2310.11511_2_1",
+        "doc_id": "2310.11511",
+        "page": 2,
+        "rerank_score": 5.228578567504883
+      },
+      {
+        "chunk_id": "2310.11511_1_2",
+        "doc_id": "2310.11511",
+        "page": 1,
+        "rerank_score": 4.861970901489258
+      },
+      {
+        "chunk_id": "2310.11511_17_0",
+        "doc_id": "2310.11511",
+        "page": 17,
+        "rerank_score": 3.2035014629364014
+      },
+      {
+        "chunk_id": "2310.11511_10_2",
+        "doc_id": "2310.11511",
+        "page": 10,
+        "rerank_score": 3.1910853385925293
+      }
+    ]
+  },
+  {
+    "question_id": "Q006",
+    "query": "What are parametric and non-parametric memory in RAG?",
+    "category": "基本概念",
+    "answerable": true,
+    "retrieval_time": 0.545455999999831,
+    "results": [
+      {
+        "chunk_id": "2005.11401_2_1",
+        "doc_id": "2005.11401",
+        "page": 2,
+        "rerank_score": 6.886829376220703
+      },
+      {
+        "chunk_id": "2005.11401_6_3",
+        "doc_id": "2005.11401",
+        "page": 6,
+        "rerank_score": 6.628891468048096
+      },
+      {
+        "chunk_id": "2005.11401_2_2",
+        "doc_id": "2005.11401",
+        "page": 2,
+        "rerank_score": 5.754270076751709
+      },
+      {
+        "chunk_id": "2005.11401_9_2",
+        "doc_id": "2005.11401",
+        "page": 9,
+        "rerank_score": 5.317892551422119
+      },
+      {
+        "chunk_id": "2005.11401_6_2",
+        "doc_id": "2005.11401",
+        "page": 6,
+        "rerank_score": 3.6309609413146973
+      }
+    ]
+  },
+  {
+    "question_id": "Q007",
+    "query": "How does DPR encode questions and passages?",
+    "category": "方法原理",
+    "answerable": true,
+    "retrieval_time": 0.5416119000001345,
+    "results": [
+      {
+        "chunk_id": "2004.04906_3_0",
+        "doc_id": "2004.04906",
+        "page": 3,
+        "rerank_score": 6.5090131759643555
+      },
+      {
+        "chunk_id": "2004.04906_2_3",
+        "doc_id": "2004.04906",
+        "page": 2,
+        "rerank_score": 6.133684158325195
+      },
+      {
+        "chunk_id": "2007.01282_3_1",
+        "doc_id": "2007.01282",
+        "page": 3,
+        "rerank_score": 5.205817222595215
+      },
+      {
+        "chunk_id": "2004.04906_5_1",
+        "doc_id": "2004.04906",
+        "page": 5,
+        "rerank_score": 5.19857931137085
+      },
+      {
+        "chunk_id": "2004.04906_12_2",
+        "doc_id": "2004.04906",
+        "page": 12,
+        "rerank_score": 4.565530776977539
+      }
+    ]
+  },
+  {
+    "question_id": "Q008",
+    "query": "How does RAG combine retrieval and generation?",
+    "category": "方法原理",
+    "answerable": true,
+    "retrieval_time": 0.5299922999993214,
+    "results": [
+      {
+        "chunk_id": "2005.11401_9_2",
+        "doc_id": "2005.11401",
+        "page": 9,
+        "rerank_score": 4.880633354187012
+      },
+      {
+        "chunk_id": "2005.11401_2_1",
+        "doc_id": "2005.11401",
+        "page": 2,
+        "rerank_score": 4.391120910644531
+      },
+      {
+        "chunk_id": "2309.15217_1_0",
+        "doc_id": "2309.15217",
+        "page": 1,
+        "rerank_score": 3.722248077392578
+      },
+      {
+        "chunk_id": "2310.11511_1_2",
+        "doc_id": "2310.11511",
+        "page": 1,
+        "rerank_score": 3.630573272705078
+      },
+      {
+        "chunk_id": "2005.11401_7_2",
+        "doc_id": "2005.11401",
+        "page": 7,
+        "rerank_score": 3.288862705230713
+      }
+    ]
+  },
+  {
+    "question_id": "Q009",
+    "query": "How does Fusion-in-Decoder process multiple passages?",
+    "category": "方法原理",
+    "answerable": true,
+    "retrieval_time": 0.5830717999997432,
+    "results": [
+      {
+        "chunk_id": "2007.01282_3_2",
+        "doc_id": "2007.01282",
+        "page": 3,
+        "rerank_score": 5.8366289138793945
+      },
+      {
+        "chunk_id": "2007.01282_2_0",
+        "doc_id": "2007.01282",
+        "page": 2,
+        "rerank_score": 4.957326889038086
+      },
+      {
+        "chunk_id": "2007.01282_4_2",
+        "doc_id": "2007.01282",
+        "page": 4,
+        "rerank_score": 4.123211860656738
+      },
+      {
+        "chunk_id": "2007.01282_4_0",
+        "doc_id": "2007.01282",
+        "page": 4,
+        "rerank_score": 0.4503159821033478
+      },
+      {
+        "chunk_id": "2007.01282_3_0",
+        "doc_id": "2007.01282",
+        "page": 3,
+        "rerank_score": -1.5641191005706787
+      }
+    ]
+  },
+  {
+    "question_id": "Q010",
+    "query": "How does RAGAS evaluate answer faithfulness?",
+    "category": "方法原理",
+    "answerable": true,
+    "retrieval_time": 0.5522013999998308,
+    "results": [
+      {
+        "chunk_id": "2309.15217_5_1",
+        "doc_id": "2309.15217",
+        "page": 5,
+        "rerank_score": 6.475122928619385
+      },
+      {
+        "chunk_id": "2309.15217_5_2",
+        "doc_id": "2309.15217",
+        "page": 5,
+        "rerank_score": 6.02481746673584
+      },
+      {
+        "chunk_id": "2309.15217_5_0",
+        "doc_id": "2309.15217",
+        "page": 5,
+        "rerank_score": 5.886356830596924
+      },
+      {
+        "chunk_id": "2309.15217_3_0",
+        "doc_id": "2309.15217",
+        "page": 3,
+        "rerank_score": 4.182016849517822
+      },
+      {
+        "chunk_id": "2309.15217_2_0",
+        "doc_id": "2309.15217",
+        "page": 2,
+        "rerank_score": 3.9976699352264404
+      }
+    ]
+  },
+  {
+    "question_id": "Q011",
+    "query": "How does Self-RAG decide when to retrieve evidence?",
+    "category": "方法原理",
+    "answerable": true,
+    "retrieval_time": 0.5645417999994606,
+    "results": [
+      {
+        "chunk_id": "2310.11511_4_0",
+        "doc_id": "2310.11511",
+        "page": 4,
+        "rerank_score": 4.233049392700195
+      },
+      {
+        "chunk_id": "2310.11511_2_1",
+        "doc_id": "2310.11511",
+        "page": 2,
+        "rerank_score": 4.196883678436279
+      },
+      {
+        "chunk_id": "2310.11511_17_0",
+        "doc_id": "2310.11511",
+        "page": 17,
+        "rerank_score": 3.565938949584961
+      },
+      {
+        "chunk_id": "2310.11511_6_0",
+        "doc_id": "2310.11511",
+        "page": 6,
+        "rerank_score": 2.7945127487182617
+      },
+      {
+        "chunk_id": "2310.11511_3_2",
+        "doc_id": "2310.11511",
+        "page": 3,
+        "rerank_score": 2.7619335651397705
+      }
+    ]
+  },
+  {
+    "question_id": "Q012",
+    "query": "How does Self-RAG use reflection tokens?",
+    "category": "方法原理",
+    "answerable": true,
+    "retrieval_time": 0.571463400000539,
+    "results": [
+      {
+        "chunk_id": "2310.11511_3_2",
+        "doc_id": "2310.11511",
+        "page": 3,
+        "rerank_score": 7.552894592285156
+      },
+      {
+        "chunk_id": "2310.11511_2_2",
+        "doc_id": "2310.11511",
+        "page": 2,
+        "rerank_score": 7.107824325561523
+      },
+      {
+        "chunk_id": "2310.11511_2_1",
+        "doc_id": "2310.11511",
+        "page": 2,
+        "rerank_score": 6.623867988586426
+      },
+      {
+        "chunk_id": "2310.11511_1_2",
+        "doc_id": "2310.11511",
+        "page": 1,
+        "rerank_score": 6.263421058654785
+      },
+      {
+        "chunk_id": "2310.11511_3_1",
+        "doc_id": "2310.11511",
+        "page": 3,
+        "rerank_score": 6.100489616394043
+      }
+    ]
+  },
+  {
+    "question_id": "Q013",
+    "query": "How does DPR perform compared with BM25 on open-domain QA?",
+    "category": "实验结果",
+    "answerable": true,
+    "retrieval_time": 0.571172299999489,
+    "results": [
+      {
+        "chunk_id": "2004.04906_7_0",
+        "doc_id": "2004.04906",
+        "page": 7,
+        "rerank_score": 7.152905464172363
+      },
+      {
+        "chunk_id": "2004.04906_8_1",
+        "doc_id": "2004.04906",
+        "page": 8,
+        "rerank_score": 4.816317081451416
+      },
+      {
+        "chunk_id": "2004.04906_12_1",
+        "doc_id": "2004.04906",
+        "page": 12,
+        "rerank_score": 4.365536212921143
+      },
+      {
+        "chunk_id": "2004.04906_2_1",
+        "doc_id": "2004.04906",
+        "page": 2,
+        "rerank_score": 4.28277587890625
+      },
+      {
+        "chunk_id": "2004.04906_5_2",
+        "doc_id": "2004.04906",
+        "page": 5,
+        "rerank_score": 4.043356895446777
+      }
+    ]
+  },
+  {
+    "question_id": "Q014",
+    "query": "What experimental improvements does RAG achieve on knowledge-intensive tasks?",
+    "category": "实验结果",
+    "answerable": true,
+    "retrieval_time": 0.5552807000003668,
+    "results": [
+      {
+        "chunk_id": "2310.11511_1_1",
+        "doc_id": "2310.11511",
+        "page": 1,
+        "rerank_score": 3.621792793273926
+      },
+      {
+        "chunk_id": "2005.11401_2_2",
+        "doc_id": "2005.11401",
+        "page": 2,
+        "rerank_score": 3.3713088035583496
+      },
+      {
+        "chunk_id": "2310.11511_2_2",
+        "doc_id": "2310.11511",
+        "page": 2,
+        "rerank_score": 3.301962375640869
+      },
+      {
+        "chunk_id": "2005.11401_4_2",
+        "doc_id": "2005.11401",
+        "page": 4,
+        "rerank_score": 3.1540915966033936
+      },
+      {
+        "chunk_id": "2005.11401_1_0",
+        "doc_id": "2005.11401",
+        "page": 1,
+        "rerank_score": 2.9099621772766113
+      }
+    ]
+  },
+  {
+    "question_id": "Q015",
+    "query": "How does the number of retrieved passages affect Fusion-in-Decoder performance?",
+    "category": "实验结果",
+    "answerable": true,
+    "retrieval_time": 0.6032338000004529,
+    "results": [
+      {
+        "chunk_id": "2007.01282_4_0",
+        "doc_id": "2007.01282",
+        "page": 4,
+        "rerank_score": 4.7163825035095215
+      },
+      {
+        "chunk_id": "2007.01282_3_2",
+        "doc_id": "2007.01282",
+        "page": 3,
+        "rerank_score": 4.308931350708008
+      },
+      {
+        "chunk_id": "2007.01282_2_0",
+        "doc_id": "2007.01282",
+        "page": 2,
+        "rerank_score": 3.955294609069824
+      },
+      {
+        "chunk_id": "2007.01282_4_2",
+        "doc_id": "2007.01282",
+        "page": 4,
+        "rerank_score": 3.2748818397521973
+      },
+      {
+        "chunk_id": "2007.01282_5_0",
+        "doc_id": "2007.01282",
+        "page": 5,
+        "rerank_score": -0.6099801659584045
+      }
+    ]
+  },
+  {
+    "question_id": "Q016",
+    "query": "How well do RAGAS metrics agree with human judgments?",
+    "category": "实验结果",
+    "answerable": true,
+    "retrieval_time": 0.5801633999999467,
+    "results": [
+      {
+        "chunk_id": "2309.15217_5_0",
+        "doc_id": "2309.15217",
+        "page": 5,
+        "rerank_score": 4.264984130859375
+      },
+      {
+        "chunk_id": "2005.11401_5_1",
+        "doc_id": "2005.11401",
+        "page": 5,
+        "rerank_score": 1.7590402364730835
+      },
+      {
+        "chunk_id": "2309.15217_5_2",
+        "doc_id": "2309.15217",
+        "page": 5,
+        "rerank_score": 1.0174640417099
+      },
+      {
+        "chunk_id": "2310.11511_10_2",
+        "doc_id": "2310.11511",
+        "page": 10,
+        "rerank_score": 0.37415918707847595
+      },
+      {
+        "chunk_id": "2309.15217_5_1",
+        "doc_id": "2309.15217",
+        "page": 5,
+        "rerank_score": 0.23681952059268951
+      }
+    ]
+  },
+  {
+    "question_id": "Q017",
+    "query": "How does Self-RAG perform on long-form generation tasks?",
+    "category": "实验结果",
+    "answerable": true,
+    "retrieval_time": 0.5819449000000532,
+    "results": [
+      {
+        "chunk_id": "2310.11511_1_1",
+        "doc_id": "2310.11511",
+        "page": 1,
+        "rerank_score": 5.566007137298584
+      },
+      {
+        "chunk_id": "2310.11511_2_2",
+        "doc_id": "2310.11511",
+        "page": 2,
+        "rerank_score": 5.17338752746582
+      },
+      {
+        "chunk_id": "2310.11511_1_2",
+        "doc_id": "2310.11511",
+        "page": 1,
+        "rerank_score": 4.396481513977051
+      },
+      {
+        "chunk_id": "2310.11511_2_1",
+        "doc_id": "2310.11511",
+        "page": 2,
+        "rerank_score": 3.9920873641967773
+      },
+      {
+        "chunk_id": "2310.11511_3_2",
+        "doc_id": "2310.11511",
+        "page": 3,
+        "rerank_score": 3.5657248497009277
+      }
+    ]
+  },
+  {
+    "question_id": "Q018",
+    "query": "What improvements does Self-RAG achieve in citation precision?",
+    "category": "实验结果",
+    "answerable": true,
+    "retrieval_time": 0.5741189999998824,
+    "results": [
+      {
+        "chunk_id": "2310.11511_8_3",
+        "doc_id": "2310.11511",
+        "page": 8,
+        "rerank_score": 4.972867965698242
+      },
+      {
+        "chunk_id": "2310.11511_1_1",
+        "doc_id": "2310.11511",
+        "page": 1,
+        "rerank_score": 4.565071105957031
+      },
+      {
+        "chunk_id": "2310.11511_2_2",
+        "doc_id": "2310.11511",
+        "page": 2,
+        "rerank_score": 4.482175827026367
+      },
+      {
+        "chunk_id": "2310.11511_10_1",
+        "doc_id": "2310.11511",
+        "page": 10,
+        "rerank_score": 3.5288376808166504
+      },
+      {
+        "chunk_id": "2310.11511_9_2",
+        "doc_id": "2310.11511",
+        "page": 9,
+        "rerank_score": 2.582930088043213
+      }
+    ]
+  },
+  {
+    "question_id": "Q019",
+    "query": "How do DPR and RAG differ in their main objectives?",
+    "category": "跨论文对比",
+    "answerable": true,
+    "retrieval_time": 0.5326420000001235,
+    "results": [
+      {
+        "chunk_id": "2005.11401_3_1",
+        "doc_id": "2005.11401",
+        "page": 3,
+        "rerank_score": -0.4781690835952759
+      },
+      {
+        "chunk_id": "2005.11401_5_2",
+        "doc_id": "2005.11401",
+        "page": 5,
+        "rerank_score": -0.9270133376121521
+      },
+      {
+        "chunk_id": "2004.04906_2_3",
+        "doc_id": "2004.04906",
+        "page": 2,
+        "rerank_score": -1.8518688678741455
+      },
+      {
+        "chunk_id": "2004.04906_12_1",
+        "doc_id": "2004.04906",
+        "page": 12,
+        "rerank_score": -2.2687439918518066
+      },
+      {
+        "chunk_id": "2004.04906_7_0",
+        "doc_id": "2004.04906",
+        "page": 7,
+        "rerank_score": -3.086090564727783
+      }
+    ]
+  },
+  {
+    "question_id": "Q020",
+    "query": "How does Self-RAG differ from conventional RAG?",
+    "category": "跨论文对比",
+    "answerable": true,
+    "retrieval_time": 0.5724271999997654,
+    "results": [
+      {
+        "chunk_id": "2310.11511_10_2",
+        "doc_id": "2310.11511",
+        "page": 10,
+        "rerank_score": 2.864560127258301
+      },
+      {
+        "chunk_id": "2310.11511_9_2",
+        "doc_id": "2310.11511",
+        "page": 9,
+        "rerank_score": 2.5841448307037354
+      },
+      {
+        "chunk_id": "2310.11511_2_1",
+        "doc_id": "2310.11511",
+        "page": 2,
+        "rerank_score": 2.1788759231567383
+      },
+      {
+        "chunk_id": "2310.11511_3_2",
+        "doc_id": "2310.11511",
+        "page": 3,
+        "rerank_score": 1.957764744758606
+      },
+      {
+        "chunk_id": "2310.11511_1_2",
+        "doc_id": "2310.11511",
+        "page": 1,
+        "rerank_score": 1.1946607828140259
+      }
+    ]
+  },
+  {
+    "question_id": "Q021",
+    "query": "How do RAG and Fusion-in-Decoder integrate retrieved passages differently?",
+    "category": "跨论文对比",
+    "answerable": true,
+    "retrieval_time": 0.5977526999995462,
+    "results": [
+      {
+        "chunk_id": "2007.01282_3_2",
+        "doc_id": "2007.01282",
+        "page": 3,
+        "rerank_score": 4.036635875701904
+      },
+      {
+        "chunk_id": "2007.01282_2_0",
+        "doc_id": "2007.01282",
+        "page": 2,
+        "rerank_score": 2.4311211109161377
+      },
+      {
+        "chunk_id": "2310.11511_2_1",
+        "doc_id": "2310.11511",
+        "page": 2,
+        "rerank_score": 1.0021246671676636
+      },
+      {
+        "chunk_id": "2007.01282_4_2",
+        "doc_id": "2007.01282",
+        "page": 4,
+        "rerank_score": 0.797675371170044
+      },
+      {
+        "chunk_id": "2007.01282_4_0",
+        "doc_id": "2007.01282",
+        "page": 4,
+        "rerank_score": 0.4466615319252014
+      }
+    ]
+  },
+  {
+    "question_id": "Q022",
+    "query": "How do RAGAS and Self-RAG address factual accuracy differently?",
+    "category": "跨论文对比",
+    "answerable": true,
+    "retrieval_time": 0.5766887999998289,
+    "results": [
+      {
+        "chunk_id": "2310.11511_1_1",
+        "doc_id": "2310.11511",
+        "page": 1,
+        "rerank_score": 4.304637908935547
+      },
+      {
+        "chunk_id": "2310.11511_2_1",
+        "doc_id": "2310.11511",
+        "page": 2,
+        "rerank_score": 3.78867769241333
+      },
+      {
+        "chunk_id": "2310.11511_1_2",
+        "doc_id": "2310.11511",
+        "page": 1,
+        "rerank_score": 3.6527252197265625
+      },
+      {
+        "chunk_id": "2310.11511_20_2",
+        "doc_id": "2310.11511",
+        "page": 20,
+        "rerank_score": 2.1220579147338867
+      },
+      {
+        "chunk_id": "2310.11511_17_0",
+        "doc_id": "2310.11511",
+        "page": 17,
+        "rerank_score": 1.7655668258666992
+      }
+    ]
+  },
+  {
+    "question_id": "Q023",
+    "query": "What roles do dense retrieval and generative readers play in open-domain QA?",
+    "category": "跨论文对比",
+    "answerable": true,
+    "retrieval_time": 0.5893499999992855,
+    "results": [
+      {
+        "chunk_id": "2004.04906_9_1",
+        "doc_id": "2004.04906",
+        "page": 9,
+        "rerank_score": 4.176657676696777
+      },
+      {
+        "chunk_id": "2004.04906_1_0",
+        "doc_id": "2004.04906",
+        "page": 1,
+        "rerank_score": 4.048251628875732
+      },
+      {
+        "chunk_id": "2004.04906_9_0",
+        "doc_id": "2004.04906",
+        "page": 9,
+        "rerank_score": 2.443551540374756
+      },
+      {
+        "chunk_id": "2004.04906_2_2",
+        "doc_id": "2004.04906",
+        "page": 2,
+        "rerank_score": 2.0472164154052734
+      },
+      {
+        "chunk_id": "2004.04906_1_1",
+        "doc_id": "2004.04906",
+        "page": 1,
+        "rerank_score": 1.8480613231658936
+      }
+    ]
+  },
+  {
+    "question_id": "Q024",
+    "query": "What is the difference between RAG-Sequence and RAG-Token?",
+    "category": "专业细节",
+    "answerable": true,
+    "retrieval_time": 0.5865948999999091,
+    "results": [
+      {
+        "chunk_id": "2005.11401_3_0",
+        "doc_id": "2005.11401",
+        "page": 3,
+        "rerank_score": 3.6462771892547607
+      },
+      {
+        "chunk_id": "2005.11401_3_1",
+        "doc_id": "2005.11401",
+        "page": 3,
+        "rerank_score": 3.6255686283111572
+      },
+      {
+        "chunk_id": "2005.11401_7_2",
+        "doc_id": "2005.11401",
+        "page": 7,
+        "rerank_score": 3.364137649536133
+      },
+      {
+        "chunk_id": "2005.11401_8_1",
+        "doc_id": "2005.11401",
+        "page": 8,
+        "rerank_score": 2.362217903137207
+      },
+      {
+        "chunk_id": "2005.11401_17_0",
+        "doc_id": "2005.11401",
+        "page": 17,
+        "rerank_score": 1.752917766571045
+      }
+    ]
+  },
+  {
+    "question_id": "Q025",
+    "query": "How are in-batch negatives used in DPR training?",
+    "category": "专业细节",
+    "answerable": true,
+    "retrieval_time": 0.5832075000007535,
+    "results": [
+      {
+        "chunk_id": "2004.04906_6_1",
+        "doc_id": "2004.04906",
+        "page": 6,
+        "rerank_score": 5.93804931640625
+      },
+      {
+        "chunk_id": "2004.04906_6_2",
+        "doc_id": "2004.04906",
+        "page": 6,
+        "rerank_score": 4.848359107971191
+      },
+      {
+        "chunk_id": "2004.04906_4_0",
+        "doc_id": "2004.04906",
+        "page": 4,
+        "rerank_score": 4.528749465942383
+      },
+      {
+        "chunk_id": "2004.04906_5_0",
+        "doc_id": "2004.04906",
+        "page": 5,
+        "rerank_score": 3.2144546508789062
+      },
+      {
+        "chunk_id": "2004.04906_5_1",
+        "doc_id": "2004.04906",
+        "page": 5,
+        "rerank_score": 3.014716625213623
+      }
+    ]
+  },
+  {
+    "question_id": "Q026",
+    "query": "What are the main evaluation dimensions proposed by RAGAS?",
+    "category": "专业细节",
+    "answerable": true,
+    "retrieval_time": 0.5548740999993242,
+    "results": [
+      {
+        "chunk_id": "2309.15217_5_2",
+        "doc_id": "2309.15217",
+        "page": 5,
+        "rerank_score": 3.819380760192871
+      },
+      {
+        "chunk_id": "2309.15217_1_0",
+        "doc_id": "2309.15217",
+        "page": 1,
+        "rerank_score": 3.020982265472412
+      },
+      {
+        "chunk_id": "2309.15217_5_0",
+        "doc_id": "2309.15217",
+        "page": 5,
+        "rerank_score": 1.8514761924743652
+      },
+      {
+        "chunk_id": "2309.15217_5_1",
+        "doc_id": "2309.15217",
+        "page": 5,
+        "rerank_score": 0.05984312295913696
+      },
+      {
+        "chunk_id": "2309.15217_1_2",
+        "doc_id": "2309.15217",
+        "page": 1,
+        "rerank_score": -0.6808629035949707
+      }
+    ]
+  },
+  {
+    "question_id": "Q027",
+    "query": "What are the different types of reflection tokens in Self-RAG?",
+    "category": "专业细节",
+    "answerable": true,
+    "retrieval_time": 0.6096609999995053,
+    "results": [
+      {
+        "chunk_id": "2310.11511_3_2",
+        "doc_id": "2310.11511",
+        "page": 3,
+        "rerank_score": 5.88291597366333
+      },
+      {
+        "chunk_id": "2310.11511_4_0",
+        "doc_id": "2310.11511",
+        "page": 4,
+        "rerank_score": 5.785326957702637
+      },
+      {
+        "chunk_id": "2310.11511_1_2",
+        "doc_id": "2310.11511",
+        "page": 1,
+        "rerank_score": 5.30403470993042
+      },
+      {
+        "chunk_id": "2310.11511_17_0",
+        "doc_id": "2310.11511",
+        "page": 17,
+        "rerank_score": 5.086246967315674
+      },
+      {
+        "chunk_id": "2310.11511_2_2",
+        "doc_id": "2310.11511",
+        "page": 2,
+        "rerank_score": 4.317011833190918
+      }
+    ]
+  },
+  {
+    "question_id": "Q028",
+    "query": "What exact electricity cost was paid to train Self-RAG?",
+    "category": "无答案问题",
+    "answerable": false,
+    "retrieval_time": 0.5779191999999966,
+    "results": [
+      {
+        "chunk_id": "2310.11511_3_1",
+        "doc_id": "2310.11511",
+        "page": 3,
+        "rerank_score": -3.676875591278076
+      },
+      {
+        "chunk_id": "2310.11511_6_0",
+        "doc_id": "2310.11511",
+        "page": 6,
+        "rerank_score": -3.8513169288635254
+      },
+      {
+        "chunk_id": "2310.11511_1_2",
+        "doc_id": "2310.11511",
+        "page": 1,
+        "rerank_score": -4.420925140380859
+      },
+      {
+        "chunk_id": "2310.11511_2_1",
+        "doc_id": "2310.11511",
+        "page": 2,
+        "rerank_score": -4.635837554931641
+      },
+      {
+        "chunk_id": "2310.11511_3_2",
+        "doc_id": "2310.11511",
+        "page": 3,
+        "rerank_score": -4.652665138244629
+      }
+    ]
+  },
+  {
+    "question_id": "Q029",
+    "query": "What was the exact purchase price of the hardware used to train DPR?",
+    "category": "无答案问题",
+    "answerable": false,
+    "retrieval_time": 0.5509736000003613,
+    "results": [
+      {
+        "chunk_id": "2004.04906_8_1",
+        "doc_id": "2004.04906",
+        "page": 8,
+        "rerank_score": -3.877962350845337
+      },
+      {
+        "chunk_id": "2004.04906_8_2",
+        "doc_id": "2004.04906",
+        "page": 8,
+        "rerank_score": -4.064826965332031
+      },
+      {
+        "chunk_id": "2004.04906_5_2",
+        "doc_id": "2004.04906",
+        "page": 5,
+        "rerank_score": -4.367137432098389
+      },
+      {
+        "chunk_id": "2004.04906_6_3",
+        "doc_id": "2004.04906",
+        "page": 6,
+        "rerank_score": -4.431740760803223
+      },
+      {
+        "chunk_id": "2004.04906_5_0",
+        "doc_id": "2004.04906",
+        "page": 5,
+        "rerank_score": -4.48123025894165
+      }
+    ]
+  },
+  {
+    "question_id": "Q030",
+    "query": "What is the exact monthly maintenance cost of the original RAG system?",
+    "category": "无答案问题",
+    "answerable": false,
+    "retrieval_time": 0.5861843000002409,
+    "results": [
+      {
+        "chunk_id": "2005.11401_8_1",
+        "doc_id": "2005.11401",
+        "page": 8,
+        "rerank_score": -7.391589164733887
+      },
+      {
+        "chunk_id": "2310.11511_10_1",
+        "doc_id": "2310.11511",
+        "page": 10,
+        "rerank_score": -9.257453918457031
+      },
+      {
+        "chunk_id": "2310.11511_3_2",
+        "doc_id": "2310.11511",
+        "page": 3,
+        "rerank_score": -9.495147705078125
+      },
+      {
+        "chunk_id": "2005.11401_8_0",
+        "doc_id": "2005.11401",
+        "page": 8,
+        "rerank_score": -9.512958526611328
+      },
+      {
+        "chunk_id": "2005.11401_5_2",
+        "doc_id": "2005.11401",
+        "page": 5,
+        "rerank_score": -9.550043106079102
+      }
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+.env*
+!.env.example
+.venv/
+cache/
+__pycache__/
+*.pdf
+*.npy
+*.faiss
+*.jsonl
+indexes/
+data/processed/
+data/embeddings/
+logs/

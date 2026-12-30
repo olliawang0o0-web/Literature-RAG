@@ -1,0 +1,26 @@
+{
+  "evaluation_model": "deepseek-flash",
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "test_mode": false,
+  "question_count": 27,
+  "completed_count": 27,
+  "current_run_time": 17.314947400001984,
+  "faithfulness": {
+    "mean": 0.93892685020136,
+    "max": 1.0,
+    "min": 0.4444444444444444,
+    "valid_count": 27
+  },
+  "context_relevance": {
+    "mean": 0.9444444444444444,
+    "max": 1.0,
+    "min": 0.5,
+    "valid_count": 27
+  },
+  "answer_relevancy": {
+    "mean": 0.8585098554700206,
+    "max": 0.9999999999999579,
+    "min": 0.0,
+    "valid_count": 27
+  }
+}
